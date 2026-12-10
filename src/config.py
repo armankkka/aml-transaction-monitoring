@@ -1,9 +1,4 @@
-"""
-Shared configuration for the AML transaction monitoring demo.
-
-Everything in this project is SYNTHETIC. No real customer, bank or
-transaction data is used anywhere.
-"""
+"""Settings, FATF lists and typology names. All data in this project is synthetic."""
 from datetime import datetime
 
 SEED = 42
@@ -55,7 +50,7 @@ COUNTRY_NAMES = {
     "TR": "Turkey", **HIGH_RISK,
 }
 
-# Human-readable typology names (ground truth labels)
+# Typology names
 TYPOLOGIES = {
     "STRUCTURING": "Structuring / smurfing (cash just under EUR 10k)",
     "MULE": "Rapid in-out / pass-through (mule) account",

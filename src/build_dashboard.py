@@ -1,8 +1,6 @@
 """
-Step 3 - Build the outputs people actually look at:
-  output/dashboard_data.json    - compact data bundle for dashboards
-  screenshots-img/*.png         - static charts for LinkedIn / README
-  docs/index.html               - single-file static dashboard (GitHub Pages ready)
+Step 3: build output/dashboard_data.json, the PNG charts in screenshots-img/
+and the static dashboard docs/index.html.
 """
 from __future__ import annotations
 
@@ -30,7 +28,7 @@ ev = pd.read_csv(os.path.join(OUT, "rule_evaluation.csv"))
 typ = pd.read_csv(os.path.join(OUT, "typology_recall.csv"))
 m = json.load(open(os.path.join(OUT, "metrics.json")))
 
-# ---------------- data bundle ----------------
+# Data bundle
 tx["month"] = tx.timestamp.dt.strftime("%Y-%m")
 al["month"] = al.alert_date.dt.strftime("%Y-%m")
 monthly = (tx.groupby("month").agg(transactions=("txn_id", "size"), volume_eur=("amount_eur", "sum"))
@@ -65,7 +63,7 @@ bundle = dict(metrics=m, monthly=monthly.round(2).to_dict("records"), by_rule=by
 with open(os.path.join(OUT, "dashboard_data.json"), "w") as f:
     json.dump(bundle, f, indent=1, default=str)
 
-# ---------------- PNG charts ----------------
+# PNG charts
 BLUE, YEL, CYAN, GREY, INK = "#1F6FEB", "#E3B341", "#2BB3C0", "#9AA4AE", "#1B1F24"
 plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.edgecolor": "#C9D1D9", "axes.titleweight": "bold", "axes.titlesize": 12})
@@ -132,7 +130,7 @@ for y, (_, rr) in enumerate(h.iterrows()):
 fig.text(.01, .01, SUB + " · FATF lists as of 30 Oct 2026 plenary", fontsize=9, color="#57606A")
 fig.tight_layout(rect=(0, .03, 1, 1)); fig.savefig(os.path.join(IMG, "03_risk_and_jurisdictions.png"), facecolor="white"); plt.close(fig)
 
-# ---------------- static HTML dashboard ----------------
+# Static HTML dashboard
 tpl = open(os.path.join(os.path.dirname(__file__), "dashboard_template.html"), encoding="utf-8").read()
 html = tpl.replace("/*__DATA__*/null", json.dumps(bundle, default=str))
 with open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8") as f:

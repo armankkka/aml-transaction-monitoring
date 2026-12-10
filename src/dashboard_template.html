@@ -58,7 +58,7 @@
   <h2>Methodology</h2>
   <div class="card" style="font-size:14px;line-height:1.55">
     <p><b>Data.</b> 400 synthetic customers (320 individuals, 80 businesses) with KYC profiles and ~38k transactions over Jan–Jun 2026. Seven money-laundering typologies were injected into 71 customers; about 20% of cases were made deliberately "evasive", and legitimate look-alikes (cash-heavy restaurants, family remittances, property sales) were added so false positives are realistic.</p>
-    <p><b>Detection.</b> Seven explainable rule scenarios like those in bank transaction-monitoring systems, plus an Isolation Forest anomaly score on customer-month features. The customer risk score (0–100) combines KYC rating, rule hits and anomaly percentile.</p>
+    <p><b>Detection.</b> Seven rule scenarios like those in bank transaction-monitoring systems, plus an Isolation Forest anomaly score on customer-month features. The customer risk score (0–100) combines KYC rating, rule hits and anomaly percentile.</p>
     <p><b>Context.</b> In Ireland, designated persons under the Criminal Justice (Money Laundering and Terrorist Financing) Act 2010 (as amended) must report suspicious transactions to FIU Ireland (An Garda Síochána) and the Revenue Commissioners; the Central Bank of Ireland supervises financial institutions' AML compliance. The EU AML Regulation applies from 10 July 2027, and AMLA (Frankfurt) is due to start direct supervision of selected entities in 2028. An alert is not a report — an analyst investigates first.</p>
     <p><b>Limits.</b> Suspicious customers make up ~18% of this dataset, far more than in reality, so precision here is much higher than a real bank would see. Thresholds were set by hand, not tuned on real data.</p>
   </div>

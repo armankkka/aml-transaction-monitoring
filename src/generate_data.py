@@ -1,22 +1,7 @@
 """
-Step 1 - Generate a SYNTHETIC banking dataset with injected money-laundering
-typologies (the "ground truth" used later to evaluate the detection rules).
-
-Outputs (in data/):
-  customers.csv      - KYC-style customer profiles
-  counterparties.csv - external parties customers transact with
-  transactions.csv   - ~40k transactions, each labelled with a typology or NONE
-
-Design notes
-------------
-* Normal behaviour is driven by each customer's KYC profile (segment,
-  occupation, expected monthly turnover).
-* Seven typologies are injected into a disjoint set of customers.
-* Deliberate "legitimate noise" is added (cash-heavy restaurants, family
-  remittances to grey-list countries, one-off property sales...) so that the
-  rules generate realistic false positives.
-* A few typology cases are deliberately "evasive" (e.g. cash deposits at
-  EUR 6.5-7.9k instead of just under 10k) so that recall is not trivially 100%.
+Step 1: generate a synthetic bank. Seven money-laundering typologies are
+injected into some customers, and these labels are used later to check the rules.
+Writes customers.csv, counterparties.csv and transactions.csv to data/.
 """
 from __future__ import annotations
 
@@ -33,9 +18,7 @@ rng = np.random.default_rng(SEED)
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 DAYS = (END - START).days + 1
 
-# --------------------------------------------------------------------------
 # 1. Customers (KYC profiles)
-# --------------------------------------------------------------------------
 IND_OCCUPATIONS = {  # occupation: (weight, median monthly turnover EUR)
     "Employee": (0.50, 3200), "Student": (0.14, 900), "Self-employed": (0.12, 4500),
     "Retired": (0.10, 2200), "Healthcare worker": (0.08, 3800),
@@ -91,7 +74,7 @@ for i in range(N_INDIVIDUALS + N_BUSINESSES):
         country = residence_country()
     turnover = float(np.round(med * rng.lognormal(0, 0.35), -1))
     pep = bool(rng.random() < 0.015)
-    # Simple KYC risk rating, as an onboarding team would assign it
+    # Simple KYC risk rating
     pts = 0
     pts += 2 if occ in ("Money service business",) else 0
     pts += 1 if cash_int else 0
@@ -109,9 +92,7 @@ for i in range(N_INDIVIDUALS + N_BUSINESSES):
     ))
 cust = pd.DataFrame(customers)
 
-# --------------------------------------------------------------------------
 # 2. Counterparties (external payers / payees)
-# --------------------------------------------------------------------------
 CP_COUNTRIES = ["IE"] * 60 + ["GB"] * 8 + ["DE"] * 5 + ["FR"] * 4 + ["NL"] * 4 + \
                ["PL"] * 4 + ["LT"] * 2 + ["ES"] * 3 + ["US"] * 4 + ["CN"] * 3 + ["IN"] * 2 + ["AE"] * 2 + ["TR"] * 1
 cps = []
@@ -130,9 +111,7 @@ cp_by_country = cp.groupby("country").counterparty_id.apply(list).to_dict()
 cp_country = dict(zip(cp.counterparty_id, cp.country))
 cp_name = dict(zip(cp.counterparty_id, cp.name))
 
-# --------------------------------------------------------------------------
 # 3. Transaction helpers
-# --------------------------------------------------------------------------
 rows: list[dict] = []
 
 
@@ -151,9 +130,7 @@ def local_cp():
     return rng.choice(cp_local)
 
 
-# --------------------------------------------------------------------------
-# 4. Choose which customers carry which typology (disjoint sets)
-# --------------------------------------------------------------------------
+# 4. Pick which customers get which typology
 ind_ids = cust[cust.segment == "Individual"].customer_id.tolist()
 bus_ids = cust[cust.segment == "Business"].customer_id.tolist()
 rng.shuffle(ind_ids); rng.shuffle(bus_ids)
@@ -166,7 +143,7 @@ for typ, n_ind, n_bus in plan:
         assign[ind_ids[ii]] = typ; ii += 1
     for _ in range(n_bus):
         assign[bus_ids[bi]] = typ; bi += 1
-# Legitimate customers that will create realistic false positives
+# Normal customers that look suspicious
 legit_ind = ind_ids[ii:]; legit_bus = bus_ids[bi:]
 legit_dormant = set(legit_ind[:10])            # dormant, then wake up legitimately
 legit_remit = set(legit_ind[10:28])            # family remittances to grey-list countries
@@ -178,9 +155,7 @@ cust["typology"] = cust.customer_id.map(assign).fillna("NONE")
 
 dormant_all = {c for c, t in assign.items() if t == "DORMANT"} | legit_dormant
 
-# --------------------------------------------------------------------------
-# 5. Normal (legitimate) behaviour for everyone
-# --------------------------------------------------------------------------
+# 5. Normal behaviour for everyone
 months = pd.date_range(START, END, freq="MS")
 C = cust.set_index("customer_id")
 for cid, c in C.iterrows():
@@ -233,9 +208,7 @@ for cid, c in C.iterrows():
                     add(cid, rand_ts(m0, m1), "OUT", T * rng.uniform(.05, .15), "SWIFT",
                         rng.choice(cp_by_country["CN"] + cp_by_country["US"] + cp_by_country["TR"]))
 
-# --------------------------------------------------------------------------
-# 6. Legitimate behaviour that LOOKS suspicious (source of false positives)
-# --------------------------------------------------------------------------
+# 6. Normal behaviour that looks suspicious (gives false positives)
 for cid in sorted(legit_cash_heavy):      # busy restaurant banking weekend takings
     for m in months:
         m0 = (m - START).days
@@ -271,9 +244,7 @@ for cid in legit_bus[-6:]:
     for _ in range(rng.integers(20, 35)):
         add(cid, rand_ts(d, d + 6), "IN", rng.uniform(40, 400), "INSTANT", local_cp())
 
-# --------------------------------------------------------------------------
-# 7. Inject money-laundering typologies (ground truth)
-# --------------------------------------------------------------------------
+# 7. Inject the money-laundering typologies
 for cid, typ in assign.items():
     c = C.loc[cid]
     T = c.expected_monthly_turnover
@@ -342,9 +313,7 @@ for cid, typ in assign.items():
         add(cid, rand_ts(d0 + span, d0 + span + 3), "OUT", total * .92, "SWIFT",
             rng.choice(cp_by_country["GB"] + cp_by_country["AE"]), typ)
 
-# --------------------------------------------------------------------------
-# 8. Assemble and save
-# --------------------------------------------------------------------------
+# 8. Put everything together and save
 tx = pd.DataFrame(rows)
 tx = tx[(tx.timestamp >= START) & (tx.timestamp <= END)].sort_values("timestamp").reset_index(drop=True)
 tx.insert(0, "txn_id", [f"T{i+1:06d}" for i in range(len(tx))])

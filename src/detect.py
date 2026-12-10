@@ -1,12 +1,7 @@
 """
-Step 2 - Transaction monitoring: rule-based scenarios + unsupervised anomaly
-score, customer risk scoring and evaluation against the synthetic ground truth.
-
-Outputs (in output/):
-  alerts.csv              - one row per alert, with rule & reason code
-  customer_risk.csv       - risk score (0-100) per customer, with reason codes
-  rule_evaluation.csv     - precision / recall / FPR per rule
-  metrics.json            - headline numbers used by the dashboards
+Step 2: run the rules R01-R07, the Isolation Forest anomaly score and the
+customer risk score, then compare the alerts with the injected typologies.
+Writes alerts.csv, customer_risk.csv, rule_evaluation.csv and metrics.json to output/.
 """
 from __future__ import annotations
 
@@ -27,10 +22,7 @@ C = cust.set_index("customer_id")
 OUT = os.path.join(BASE, "output")
 os.makedirs(OUT, exist_ok=True)
 
-# --------------------------------------------------------------------------
-# Rule catalogue (thresholds are illustrative, chosen like a TM analyst would
-# tune them: simple, explainable, and tied to a typology)
-# --------------------------------------------------------------------------
+# Rules and their reason codes (thresholds are only illustrative)
 RULES = {
     "R01": dict(name="Structuring: cash just under EUR 10k", typology="STRUCTURING", weight=25,
                 reason="RC01 - 3+ cash deposits of EUR 8,000-9,999 within 30 days"),
@@ -72,17 +64,17 @@ def window_count_alerts(rule, g, min_count, days, label):
             last_alert = times[i]
 
 
-# ---- R01 Structuring -----------------------------------------------------
+# R01 Structuring
 cash = tx[(tx.channel == "CASH_DEPOSIT") & tx.amount_eur.between(8000, 9999.99)]
 for cid, g in cash.groupby("customer_id"):
     window_count_alerts("R01", g, 3, 30, "cash deposits of EUR 8-10k")
 
-# ---- R03 Round amounts ---------------------------------------------------
+# R03 Round amounts
 rnd = tx[(tx.channel != "CARD") & (tx.amount_eur >= 3000) & (tx.amount_eur % 1000 == 0)]
 for cid, g in rnd.groupby("customer_id"):
     window_count_alerts("R03", g, 3, 30, "round-amount transfers")
 
-# ---- R02 Rapid in-out (daily aggregation, 3-day rolling window) ------------
+# R02 Rapid in-out (daily totals, 3-day rolling window)
 tx["day"] = tx.timestamp.dt.normalize()
 daily = tx.pivot_table(index=["customer_id", "day"], columns="direction", values="amount_eur",
                        aggfunc="sum", fill_value=0).reset_index()
@@ -98,7 +90,7 @@ for cid, g in daily.groupby("customer_id"):
             raise_alert("R02", cid, day, inn[day], f"in EUR {inn[day]:,.0f} / out EUR {out[day]:,.0f} within 3 days")
             last = day
 
-# ---- R04 Activity spike vs profile ---------------------------------------
+# R04 Activity spike vs profile
 tx["month"] = tx.timestamp.dt.to_period("M")
 mon_in = tx[tx.direction == "IN"].groupby(["customer_id", "month"]).amount_eur.sum().reset_index()
 mon_in["expected"] = mon_in.customer_id.map(C.expected_monthly_turnover)
@@ -106,7 +98,7 @@ for _, r in mon_in[(mon_in.amount_eur > 3 * mon_in.expected) & (mon_in.amount_eu
     raise_alert("R04", r.customer_id, r.month.end_time, r.amount_eur,
                 f"inflows {r.amount_eur / r.expected:.1f}x expected monthly turnover")
 
-# ---- R05 High-risk jurisdictions -----------------------------------------
+# R05 High-risk jurisdictions
 blk = tx[tx.counterparty_country.isin(FATF_BLACK)]
 for _, r in blk.iterrows():
     raise_alert("R05", r.customer_id, r.timestamp, r.amount_eur,
@@ -123,7 +115,7 @@ for cid, g in grey.groupby("customer_id"):
             raise_alert("R05", cid, t[i], s, f"EUR {s:,.0f} with FATF grey-list ({ctry}) in 30 days")
             last = t[i]
 
-# ---- R06 Dormant reactivation --------------------------------------------
+# R06 Dormant reactivation
 START = tx.timestamp.min().normalize()
 for cid, g in tx.groupby("customer_id"):
     t = g.timestamp.sort_values().reset_index(drop=True)
@@ -135,7 +127,7 @@ for cid, g in tx.groupby("customer_id"):
         if moved >= 5000:
             raise_alert("R06", cid, wake, moved, f"reactivated after {gaps[i]} days; EUR {moved:,.0f} moved in 30 days")
 
-# ---- R07 Fan-in ----------------------------------------------------------
+# R07 Fan-in
 inb = tx[(tx.direction == "IN") & (tx.counterparty_id.str.startswith("P"))].sort_values("timestamp")
 for cid, g in inb.groupby("customer_id"):
     thr = 25 if C.at[cid, "segment"] == "Business" else 10
@@ -154,9 +146,7 @@ al.insert(0, "alert_id", [f"A{i+1:04d}" for i in range(len(al))])
 al["rule_name"] = al.rule_id.map(lambda r: RULES[r]["name"])
 al["reason_code"] = al.rule_id.map(lambda r: RULES[r]["reason"].split(" - ")[0])
 
-# --------------------------------------------------------------------------
-# Unsupervised anomaly score: Isolation Forest on customer-month features
-# --------------------------------------------------------------------------
+# Isolation Forest anomaly score on customer-month features
 tx["is_cash_dep"] = tx.channel == "CASH_DEPOSIT"
 tx["near_10k_cash"] = tx.is_cash_dep & tx.amount_eur.between(8000, 9999.99)
 tx["hr"] = tx.counterparty_country.isin(list(FATF_BLACK) + list(FATF_GREY))
@@ -192,9 +182,7 @@ iso = IsolationForest(n_estimators=300, contamination="auto", random_state=SEED)
 feat["anomaly"] = -iso.score_samples(X)     # higher = more anomalous
 cust_anom = feat.groupby("customer_id").anomaly.max()
 
-# --------------------------------------------------------------------------
-# Customer risk score (0-100) = KYC base + rule hits + anomaly percentile
-# --------------------------------------------------------------------------
+# Customer risk score (0-100) = KYC points + rule points + anomaly percentile
 kyc_pts = {"Low": 5, "Medium": 15, "High": 25}
 # Risk bands: Low < 35 <= Medium < 60 <= High
 BANDS = [-1, 34.99, 59.99, 101]
@@ -216,9 +204,7 @@ al = al.merge(risk[["customer_id", "risk_score", "typology"]], on="customer_id",
 al["priority"] = pd.cut(al.risk_score, BANDS, labels=["Low", "Medium", "High"]).astype(str)
 al["true_positive"] = al.typology != "NONE"     # vs synthetic ground truth
 
-# --------------------------------------------------------------------------
-# Evaluation vs injected ground truth (customer level)
-# --------------------------------------------------------------------------
+# Evaluation against the injected typologies (customer level)
 susp = set(cust.customer_id[cust.typology != "NONE"])
 legit = set(cust.customer_id) - susp
 rows = []
@@ -240,7 +226,7 @@ ev = pd.DataFrame(rows)
 flag_any = set(al.customer_id)
 tp, fp = len(flag_any & susp), len(flag_any & legit)
 fn = len(susp - flag_any)
-# which suspicious customers did the rules miss, and does the anomaly model rank them high?
+# customers the rules missed, and whether the anomaly model ranks them high
 top_k = int(round(len(cust) * .10))
 top_anom = set(risk.sort_values("anomaly_score", ascending=False).customer_id.head(top_k))
 missed = susp - flag_any
