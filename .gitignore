@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+linkedin_post.md
+explainer_ru.md

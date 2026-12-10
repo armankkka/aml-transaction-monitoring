@@ -1,0 +1,8 @@
+typology,label,cases,caught_by_any_rule,caught_by_target_rule,in_anomaly_top10pct
+STRUCTURING,Structuring / smurfing (cash just under EUR 10k),12,10,7,9
+MULE,Rapid in-out / pass-through (mule) account,12,12,12,3
+ROUND,Repeated round-amount transfers,10,10,10,5
+SPIKE,Sudden activity spike vs customer profile,10,9,9,1
+HIGH_RISK_GEO,Flows to/from FATF-listed jurisdictions,10,6,6,4
+DORMANT,Dormant account suddenly reactivated,8,8,8,5
+FAN_IN,Many-to-one fan-in (collection account),9,9,8,3

@@ -1,0 +1,177 @@
+alert_id,rule_id,customer_id,alert_date,amount_eur,detail,rule_name,reason_code,risk_score,typology,priority,true_positive
+A0001,R02,C0094,2026-01-22,11659.72,"in EUR 11,660 / out EUR 14,034 within 3 days",Rapid in-out (pass-through),RC02,74.9,FAN_IN,High,True
+A0002,R07,C0094,2026-01-22,9580.84,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,74.9,FAN_IN,High,True
+A0003,R05,C0050,2026-01-23,4665.32,OUT flow with FATF black-list country North Korea (DPRK),FATF high-risk jurisdiction,RC05,74.4,HIGH_RISK_GEO,High,True
+A0004,R01,C0019,2026-01-24,28612.63,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,69.8,STRUCTURING,High,True
+A0005,R01,C0156,2026-01-29,28148.29,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,69.7,STRUCTURING,High,True
+A0006,R04,C0016,2026-01-31,77654.6,inflows 25.1x expected monthly turnover,Activity spike vs KYC profile,RC04,54.3,ROUND,Medium,True
+A0007,R04,C0019,2026-01-31,49150.92,inflows 28.1x expected monthly turnover,Activity spike vs KYC profile,RC04,69.8,STRUCTURING,High,True
+A0008,R04,C0094,2026-01-31,17424.56,inflows 5.8x expected monthly turnover,Activity spike vs KYC profile,RC04,74.9,FAN_IN,High,True
+A0009,R04,C0156,2026-01-31,30779.81,inflows 10.4x expected monthly turnover,Activity spike vs KYC profile,RC04,69.7,STRUCTURING,High,True
+A0010,R01,C0380,2026-01-31,28226.16,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,52.1,STRUCTURING,Medium,True
+A0011,R03,C0016,2026-02-01,100000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,54.3,ROUND,Medium,True
+A0012,R02,C0123,2026-02-04,22146.15,"in EUR 22,146 / out EUR 21,276 within 3 days",Rapid in-out (pass-through),RC02,66.9,MULE,High,True
+A0013,R02,C0082,2026-02-09,21121.03,"in EUR 21,121 / out EUR 19,888 within 3 days",Rapid in-out (pass-through),RC02,67.6,MULE,High,True
+A0014,R05,C0105,2026-02-11,19250.37,OUT flow with FATF black-list country North Korea (DPRK),FATF high-risk jurisdiction,RC05,64.2,HIGH_RISK_GEO,High,True
+A0015,R03,C0322,2026-02-11,75000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,43.9,ROUND,Medium,True
+A0016,R02,C0076,2026-02-13,43105.87,"in EUR 43,106 / out EUR 39,691 within 3 days",Rapid in-out (pass-through),RC02,67.4,MULE,High,True
+A0017,R07,C0301,2026-02-14,7814.49,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,62.2,FAN_IN,High,True
+A0018,R05,C0394,2026-02-14,8838.87,"EUR 8,839 with FATF grey-list (Lebanon) in 30 days",FATF high-risk jurisdiction,RC05,54.9,HIGH_RISK_GEO,Medium,True
+A0019,R07,C0200,2026-02-17,10153.7,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,63.2,FAN_IN,High,True
+A0020,R05,C0105,2026-02-24,7908.27,IN flow with FATF black-list country Myanmar,FATF high-risk jurisdiction,RC05,64.2,HIGH_RISK_GEO,High,True
+A0021,R01,C0190,2026-02-26,29057.43,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,69.8,STRUCTURING,High,True
+A0022,R01,C0398,2026-02-26,25897.95,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,62.2,NONE,High,False
+A0023,R04,C0019,2026-02-28,29388.2,inflows 16.8x expected monthly turnover,Activity spike vs KYC profile,RC04,69.8,STRUCTURING,High,True
+A0024,R04,C0076,2026-02-28,44964.69,inflows 20.4x expected monthly turnover,Activity spike vs KYC profile,RC04,67.4,MULE,High,True
+A0025,R04,C0082,2026-02-28,21970.98,inflows 22.9x expected monthly turnover,Activity spike vs KYC profile,RC04,67.6,MULE,High,True
+A0026,R04,C0099,2026-02-28,21695.48,inflows 7.0x expected monthly turnover,Activity spike vs KYC profile,RC04,69.1,STRUCTURING,High,True
+A0027,R04,C0123,2026-02-28,24806.33,inflows 7.8x expected monthly turnover,Activity spike vs KYC profile,RC04,66.9,MULE,High,True
+A0028,R04,C0130,2026-02-28,224122.72,inflows 145.5x expected monthly turnover,Activity spike vs KYC profile,RC04,53.8,NONE,Medium,False
+A0029,R04,C0132,2026-02-28,45472.88,inflows 12.6x expected monthly turnover,Activity spike vs KYC profile,RC04,40.6,SPIKE,Medium,True
+A0030,R04,C0156,2026-02-28,50839.32,inflows 17.2x expected monthly turnover,Activity spike vs KYC profile,RC04,69.7,STRUCTURING,High,True
+A0031,R04,C0190,2026-02-28,50681.53,inflows 20.9x expected monthly turnover,Activity spike vs KYC profile,RC04,69.8,STRUCTURING,High,True
+A0032,R04,C0200,2026-02-28,27715.25,inflows 16.4x expected monthly turnover,Activity spike vs KYC profile,RC04,63.2,FAN_IN,High,True
+A0033,R04,C0301,2026-02-28,24795.25,inflows 10.7x expected monthly turnover,Activity spike vs KYC profile,RC04,62.2,FAN_IN,High,True
+A0034,R05,C0375,2026-03-01,23306.93,IN flow with FATF black-list country North Korea (DPRK),FATF high-risk jurisdiction,RC05,63.9,HIGH_RISK_GEO,High,True
+A0035,R05,C0375,2026-03-02,19382.58,IN flow with FATF black-list country Myanmar,FATF high-risk jurisdiction,RC05,63.9,HIGH_RISK_GEO,High,True
+A0036,R01,C0099,2026-03-04,28916.19,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,69.1,STRUCTURING,High,True
+A0037,R05,C0291,2026-03-04,14977.54,"EUR 14,978 with FATF grey-list (Yemen) in 30 days",FATF high-risk jurisdiction,RC05,63.4,HIGH_RISK_GEO,High,True
+A0038,R05,C0251,2026-03-05,5062.65,"EUR 5,063 with FATF grey-list (Vietnam) in 30 days",FATF high-risk jurisdiction,RC05,43.0,NONE,Medium,False
+A0039,R02,C0230,2026-03-08,44551.01,"in EUR 44,551 / out EUR 40,167 within 3 days",Rapid in-out (pass-through),RC02,78.6,MULE,High,True
+A0040,R02,C0128,2026-03-12,31883.05,"in EUR 31,883 / out EUR 27,309 within 3 days",Rapid in-out (pass-through),RC02,65.4,SPIKE,High,True
+A0041,R03,C0368,2026-03-12,55000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,54.4,ROUND,Medium,True
+A0042,R02,C0191,2026-03-14,20390.83,"in EUR 20,391 / out EUR 17,480 within 3 days",Rapid in-out (pass-through),RC02,65.6,MULE,High,True
+A0043,R02,C0309,2026-03-14,33707.29,"in EUR 33,707 / out EUR 30,496 within 3 days",Rapid in-out (pass-through),RC02,65.8,MULE,High,True
+A0044,R01,C0325,2026-03-20,25455.9,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,62.9,NONE,High,False
+A0045,R01,C0341,2026-03-21,27490.82,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,63.2,NONE,High,False
+A0046,R05,C0105,2026-03-23,12017.43,OUT flow with FATF black-list country Myanmar,FATF high-risk jurisdiction,RC05,64.2,HIGH_RISK_GEO,High,True
+A0047,R01,C0354,2026-03-23,25968.97,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,62.3,NONE,High,False
+A0048,R02,C0191,2026-03-24,24242.35,"in EUR 24,242 / out EUR 22,429 within 3 days",Rapid in-out (pass-through),RC02,65.6,MULE,High,True
+A0049,R02,C0217,2026-03-26,36945.17,"in EUR 36,945 / out EUR 31,659 within 3 days",Rapid in-out (pass-through),RC02,66.4,MULE,High,True
+A0050,R04,C0026,2026-03-31,24346.02,inflows 15.9x expected monthly turnover,Activity spike vs KYC profile,RC04,43.5,STRUCTURING,Medium,True
+A0051,R04,C0078,2026-03-31,79720.48,inflows 15.5x expected monthly turnover,Activity spike vs KYC profile,RC04,63.6,ROUND,High,True
+A0052,R04,C0099,2026-03-31,22058.0,inflows 7.1x expected monthly turnover,Activity spike vs KYC profile,RC04,69.1,STRUCTURING,High,True
+A0053,R04,C0128,2026-03-31,57443.32,inflows 12.7x expected monthly turnover,Activity spike vs KYC profile,RC04,65.4,SPIKE,High,True
+A0054,R04,C0159,2026-03-31,16500.1,inflows 6.3x expected monthly turnover,Activity spike vs KYC profile,RC04,49.5,SPIKE,Medium,True
+A0055,R04,C0186,2026-03-31,24171.3,inflows 7.4x expected monthly turnover,Activity spike vs KYC profile,RC04,39.8,SPIKE,Medium,True
+A0056,R04,C0191,2026-03-31,47281.5,inflows 11.4x expected monthly turnover,Activity spike vs KYC profile,RC04,65.6,MULE,High,True
+A0057,R04,C0217,2026-03-31,36983.97,inflows 13.6x expected monthly turnover,Activity spike vs KYC profile,RC04,66.4,MULE,High,True
+A0058,R04,C0230,2026-03-31,45375.04,inflows 44.9x expected monthly turnover,Activity spike vs KYC profile,RC04,78.6,MULE,High,True
+A0059,R04,C0275,2026-03-31,23678.3,inflows 6.1x expected monthly turnover,Activity spike vs KYC profile,RC04,49.2,SPIKE,Medium,True
+A0060,R04,C0284,2026-03-31,245445.18,inflows 69.5x expected monthly turnover,Activity spike vs KYC profile,RC04,44.2,NONE,Medium,False
+A0061,R04,C0286,2026-03-31,191083.67,inflows 71.8x expected monthly turnover,Activity spike vs KYC profile,RC04,43.8,NONE,Medium,False
+A0062,R04,C0291,2026-03-31,18497.2,inflows 4.0x expected monthly turnover,Activity spike vs KYC profile,RC04,63.4,HIGH_RISK_GEO,High,True
+A0063,R04,C0309,2026-03-31,36696.04,inflows 10.8x expected monthly turnover,Activity spike vs KYC profile,RC04,65.8,MULE,High,True
+A0064,R05,C0025,2026-04-02,5073.93,"EUR 5,074 with FATF grey-list (Nepal) in 30 days",FATF high-risk jurisdiction,RC05,44.4,NONE,Medium,False
+A0065,R05,C0105,2026-04-03,24022.81,IN flow with FATF black-list country North Korea (DPRK),FATF high-risk jurisdiction,RC05,64.2,HIGH_RISK_GEO,High,True
+A0066,R02,C0017,2026-04-04,16795.58,"in EUR 16,796 / out EUR 15,835 within 3 days",Rapid in-out (pass-through),RC02,65.1,MULE,High,True
+A0067,R01,C0398,2026-04-04,25996.47,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,62.2,NONE,High,False
+A0068,R07,C0024,2026-04-06,9968.97,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,61.4,FAN_IN,High,True
+A0069,R05,C0105,2026-04-07,17826.45,IN flow with FATF black-list country Iran,FATF high-risk jurisdiction,RC05,64.2,HIGH_RISK_GEO,High,True
+A0070,R07,C0153,2026-04-07,8212.23,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,63.9,FAN_IN,High,True
+A0071,R07,C0289,2026-04-07,10045.38,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,62.0,FAN_IN,High,True
+A0072,R07,C0332,2026-04-08,7165.8,25 distinct payers in 7 days,Fan-in (many-to-one),RC07,54.0,NONE,Medium,False
+A0073,R01,C0116,2026-04-10,27919.21,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,70.0,STRUCTURING,High,True
+A0074,R03,C0021,2026-04-12,65000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,54.9,ROUND,Medium,True
+A0075,R02,C0343,2026-04-13,244373.0,"in EUR 244,373 / out EUR 915,008 within 3 days",Rapid in-out (pass-through),RC02,66.0,SPIKE,High,True
+A0076,R03,C0078,2026-04-14,100000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,63.6,ROUND,High,True
+A0077,R02,C0217,2026-04-14,25270.66,"in EUR 25,271 / out EUR 24,292 within 3 days",Rapid in-out (pass-through),RC02,66.4,MULE,High,True
+A0078,R07,C0289,2026-04-14,8790.8,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,62.0,FAN_IN,High,True
+A0079,R01,C0340,2026-04-17,27624.03,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,71.7,NONE,High,False
+A0080,R05,C0291,2026-04-18,16555.2,"EUR 16,555 with FATF grey-list (Haiti) in 30 days",FATF high-risk jurisdiction,RC05,63.4,HIGH_RISK_GEO,High,True
+A0081,R07,C0351,2026-04-18,28629.28,25 distinct payers in 7 days,Fan-in (many-to-one),RC07,43.1,NONE,Medium,False
+A0082,R07,C0386,2026-04-18,15871.72,25 distinct payers in 7 days,Fan-in (many-to-one),RC07,53.8,NONE,Medium,False
+A0083,R02,C0382,2026-04-20,68064.65,"in EUR 68,065 / out EUR 192,070 within 3 days",Rapid in-out (pass-through),RC02,77.8,SPIKE,High,True
+A0084,R02,C0118,2026-04-21,14396.31,"in EUR 14,396 / out EUR 19,869 within 3 days",Rapid in-out (pass-through),RC02,65.0,SPIKE,High,True
+A0085,R01,C0354,2026-04-25,26393.87,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,62.3,NONE,High,False
+A0086,R05,C0050,2026-04-26,24449.19,IN flow with FATF black-list country Myanmar,FATF high-risk jurisdiction,RC05,74.4,HIGH_RISK_GEO,High,True
+A0087,R01,C0051,2026-04-27,29323.81,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,69.9,STRUCTURING,High,True
+A0088,R02,C0279,2026-04-28,17083.16,"in EUR 17,083 / out EUR 16,720 within 3 days",Rapid in-out (pass-through),RC02,64.6,MULE,High,True
+A0089,R04,C0017,2026-04-30,18794.2,inflows 8.3x expected monthly turnover,Activity spike vs KYC profile,RC04,65.1,MULE,High,True
+A0090,R04,C0021,2026-04-30,45768.88,inflows 47.7x expected monthly turnover,Activity spike vs KYC profile,RC04,54.9,ROUND,Medium,True
+A0091,R04,C0024,2026-04-30,34925.32,inflows 5.7x expected monthly turnover,Activity spike vs KYC profile,RC04,61.4,FAN_IN,High,True
+A0092,R04,C0050,2026-04-30,25881.74,inflows 13.8x expected monthly turnover,Activity spike vs KYC profile,RC04,74.4,HIGH_RISK_GEO,High,True
+A0093,R04,C0051,2026-04-30,60484.67,inflows 26.1x expected monthly turnover,Activity spike vs KYC profile,RC04,69.9,STRUCTURING,High,True
+A0094,R04,C0070,2026-04-30,237375.1,inflows 55.7x expected monthly turnover,Activity spike vs KYC profile,RC04,43.3,NONE,Medium,False
+A0095,R04,C0105,2026-04-30,45152.2,inflows 11.7x expected monthly turnover,Activity spike vs KYC profile,RC04,64.2,HIGH_RISK_GEO,High,True
+A0096,R04,C0108,2026-04-30,105466.26,inflows 59.6x expected monthly turnover,Activity spike vs KYC profile,RC04,44.1,NONE,Medium,False
+A0097,R04,C0116,2026-04-30,38188.49,inflows 38.6x expected monthly turnover,Activity spike vs KYC profile,RC04,70.0,STRUCTURING,High,True
+A0098,R04,C0118,2026-04-30,27247.15,inflows 8.0x expected monthly turnover,Activity spike vs KYC profile,RC04,65.0,SPIKE,High,True
+A0099,R04,C0123,2026-04-30,44046.1,inflows 13.9x expected monthly turnover,Activity spike vs KYC profile,RC04,66.9,MULE,High,True
+A0100,R04,C0153,2026-04-30,27520.12,inflows 20.7x expected monthly turnover,Activity spike vs KYC profile,RC04,63.9,FAN_IN,High,True
+A0101,R04,C0217,2026-04-30,27555.72,inflows 10.2x expected monthly turnover,Activity spike vs KYC profile,RC04,66.4,MULE,High,True
+A0102,R04,C0266,2026-04-30,209398.5,inflows 90.6x expected monthly turnover,Activity spike vs KYC profile,RC04,53.9,NONE,Medium,False
+A0103,R04,C0279,2026-04-30,21120.6,inflows 5.0x expected monthly turnover,Activity spike vs KYC profile,RC04,64.6,MULE,High,True
+A0104,R04,C0289,2026-04-30,30065.21,inflows 9.3x expected monthly turnover,Activity spike vs KYC profile,RC04,62.0,FAN_IN,High,True
+A0105,R04,C0291,2026-04-30,23993.14,inflows 5.2x expected monthly turnover,Activity spike vs KYC profile,RC04,63.4,HIGH_RISK_GEO,High,True
+A0106,R04,C0343,2026-04-30,1173276.02,inflows 11.0x expected monthly turnover,Activity spike vs KYC profile,RC04,66.0,SPIKE,High,True
+A0107,R05,C0375,2026-04-30,23237.05,OUT flow with FATF black-list country North Korea (DPRK),FATF high-risk jurisdiction,RC05,63.9,HIGH_RISK_GEO,High,True
+A0108,R04,C0382,2026-04-30,737978.92,inflows 12.9x expected monthly turnover,Activity spike vs KYC profile,RC04,77.8,SPIKE,High,True
+A0109,R02,C0123,2026-05-01,41405.25,"in EUR 41,405 / out EUR 38,581 within 3 days",Rapid in-out (pass-through),RC02,66.9,MULE,High,True
+A0110,R03,C0149,2026-05-07,120000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,64.6,ROUND,High,True
+A0111,R02,C0309,2026-05-08,42828.32,"in EUR 42,828 / out EUR 41,147 within 3 days",Rapid in-out (pass-through),RC02,65.8,MULE,High,True
+A0112,R06,C0110,2026-05-10,111395.3,"reactivated after 129 days; EUR 111,395 moved in 30 days",Dormant account reactivation,RC06,63.0,DORMANT,High,True
+A0113,R02,C0378,2026-05-10,88725.32,"in EUR 88,725 / out EUR 81,450 within 3 days",Rapid in-out (pass-through),RC02,65.3,SPIKE,High,True
+A0114,R06,C0131,2026-05-11,11165.11,"reactivated after 130 days; EUR 11,165 moved in 30 days",Dormant account reactivation,RC06,46.3,NONE,Medium,False
+A0115,R03,C0206,2026-05-11,125000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,54.6,ROUND,Medium,True
+A0116,R06,C0244,2026-05-11,71965.86,"reactivated after 130 days; EUR 71,966 moved in 30 days",Dormant account reactivation,RC06,61.2,DORMANT,High,True
+A0117,R05,C0375,2026-05-11,5823.35,OUT flow with FATF black-list country Iran,FATF high-risk jurisdiction,RC05,63.9,HIGH_RISK_GEO,High,True
+A0118,R01,C0398,2026-05-12,26317.93,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,62.2,NONE,High,False
+A0119,R06,C0252,2026-05-13,9915.36,"reactivated after 132 days; EUR 9,915 moved in 30 days",Dormant account reactivation,RC06,46.5,NONE,Medium,False
+A0120,R02,C0211,2026-05-17,14264.51,"in EUR 14,265 / out EUR 13,496 within 3 days",Rapid in-out (pass-through),RC02,64.2,MULE,High,True
+A0121,R06,C0057,2026-05-19,45517.24,"reactivated after 138 days; EUR 45,517 moved in 30 days",Dormant account reactivation,RC06,73.1,DORMANT,High,True
+A0122,R07,C0295,2026-05-19,9685.0,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,63.7,FAN_IN,High,True
+A0123,R06,C0030,2026-05-20,74771.78,"reactivated after 139 days; EUR 74,772 moved in 30 days",Dormant account reactivation,RC06,77.7,DORMANT,High,True
+A0124,R02,C0030,2026-05-21,18574.56,"in EUR 18,575 / out EUR 27,914 within 3 days",Rapid in-out (pass-through),RC02,77.7,DORMANT,High,True
+A0125,R02,C0230,2026-05-24,29371.35,"in EUR 29,371 / out EUR 27,750 within 3 days",Rapid in-out (pass-through),RC02,78.6,MULE,High,True
+A0126,R03,C0353,2026-05-24,80000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,62.1,ROUND,High,True
+A0127,R03,C0389,2026-05-24,60000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,45.9,ROUND,Medium,True
+A0128,R02,C0055,2026-05-25,44948.21,"in EUR 44,948 / out EUR 39,442 within 3 days",Rapid in-out (pass-through),RC02,67.6,MULE,High,True
+A0129,R07,C0048,2026-05-27,7757.43,10 distinct payers in 7 days,Fan-in (many-to-one),RC07,76.8,FAN_IN,High,True
+A0130,R06,C0152,2026-05-27,10832.79,"reactivated after 146 days; EUR 10,833 moved in 30 days",Dormant account reactivation,RC06,56.1,NONE,Medium,False
+A0131,R06,C0083,2026-05-28,15742.22,"reactivated after 147 days; EUR 15,742 moved in 30 days",Dormant account reactivation,RC06,47.9,NONE,Medium,False
+A0132,R06,C0256,2026-05-29,10602.19,"reactivated after 148 days; EUR 10,602 moved in 30 days",Dormant account reactivation,RC06,46.9,NONE,Medium,False
+A0133,R03,C0385,2026-05-29,75000.0,3 round-amount transfers in 30 days,Repeated round-amount transfers,RC03,61.6,ROUND,High,True
+A0134,R04,C0003,2026-05-31,32205.47,inflows 9.7x expected monthly turnover,Activity spike vs KYC profile,RC04,42.8,STRUCTURING,Medium,True
+A0135,R04,C0030,2026-05-31,39353.57,inflows 19.2x expected monthly turnover,Activity spike vs KYC profile,RC04,77.7,DORMANT,High,True
+A0136,R04,C0047,2026-05-31,39496.5,inflows 15.9x expected monthly turnover,Activity spike vs KYC profile,RC04,44.0,STRUCTURING,Medium,True
+A0137,R02,C0048,2026-05-31,16612.03,"in EUR 16,612 / out EUR 23,209 within 3 days",Rapid in-out (pass-through),RC02,76.8,FAN_IN,High,True
+A0138,R04,C0048,2026-05-31,28319.22,inflows 7.7x expected monthly turnover,Activity spike vs KYC profile,RC04,76.8,FAN_IN,High,True
+A0139,R04,C0051,2026-05-31,20898.31,inflows 9.0x expected monthly turnover,Activity spike vs KYC profile,RC04,69.9,STRUCTURING,High,True
+A0140,R04,C0055,2026-05-31,45113.08,inflows 22.8x expected monthly turnover,Activity spike vs KYC profile,RC04,67.6,MULE,High,True
+A0141,R04,C0057,2026-05-31,23956.44,inflows 5.4x expected monthly turnover,Activity spike vs KYC profile,RC04,73.1,DORMANT,High,True
+A0142,R04,C0110,2026-05-31,58629.1,inflows 20.3x expected monthly turnover,Activity spike vs KYC profile,RC04,63.0,DORMANT,High,True
+A0143,R04,C0113,2026-05-31,17061.56,inflows 7.9x expected monthly turnover,Activity spike vs KYC profile,RC04,41.1,FAN_IN,Medium,True
+A0144,R04,C0149,2026-05-31,77027.6,inflows 30.7x expected monthly turnover,Activity spike vs KYC profile,RC04,64.6,ROUND,High,True
+A0145,R04,C0206,2026-05-31,92524.26,inflows 29.9x expected monthly turnover,Activity spike vs KYC profile,RC04,54.6,ROUND,Medium,True
+A0146,R04,C0211,2026-05-31,17017.01,inflows 5.2x expected monthly turnover,Activity spike vs KYC profile,RC04,64.2,MULE,High,True
+A0147,R04,C0230,2026-05-31,29900.88,inflows 29.6x expected monthly turnover,Activity spike vs KYC profile,RC04,78.6,MULE,High,True
+A0148,R04,C0244,2026-05-31,37876.77,inflows 9.1x expected monthly turnover,Activity spike vs KYC profile,RC04,61.2,DORMANT,High,True
+A0149,R04,C0291,2026-05-31,35771.95,inflows 7.8x expected monthly turnover,Activity spike vs KYC profile,RC04,63.4,HIGH_RISK_GEO,High,True
+A0150,R04,C0295,2026-05-31,20858.3,inflows 25.1x expected monthly turnover,Activity spike vs KYC profile,RC04,63.7,FAN_IN,High,True
+A0151,R04,C0309,2026-05-31,45757.14,inflows 13.5x expected monthly turnover,Activity spike vs KYC profile,RC04,65.8,MULE,High,True
+A0152,R04,C0353,2026-05-31,62111.38,inflows 3.5x expected monthly turnover,Activity spike vs KYC profile,RC04,62.1,ROUND,High,True
+A0153,R04,C0378,2026-05-31,467910.18,inflows 7.6x expected monthly turnover,Activity spike vs KYC profile,RC04,65.3,SPIKE,High,True
+A0154,R04,C0385,2026-05-31,66921.72,inflows 3.2x expected monthly turnover,Activity spike vs KYC profile,RC04,61.6,ROUND,High,True
+A0155,R06,C0265,2026-06-01,128914.88,"reactivated after 151 days; EUR 128,915 moved in 30 days",Dormant account reactivation,RC06,74.5,DORMANT,High,True
+A0156,R06,C0269,2026-06-02,88944.51,"reactivated after 152 days; EUR 88,945 moved in 30 days",Dormant account reactivation,RC06,72.4,DORMANT,High,True
+A0157,R06,C0087,2026-06-03,93662.78,"reactivated after 153 days; EUR 93,663 moved in 30 days",Dormant account reactivation,RC06,77.5,DORMANT,High,True
+A0158,R05,C0224,2026-06-04,5616.44,"EUR 5,616 with FATF grey-list (Vietnam) in 30 days",FATF high-risk jurisdiction,RC05,44.7,NONE,Medium,False
+A0159,R05,C0114,2026-06-05,7585.74,"EUR 7,586 with FATF grey-list (Lebanon) in 30 days",FATF high-risk jurisdiction,RC05,48.1,HIGH_RISK_GEO,Medium,True
+A0160,R06,C0098,2026-06-09,105102.08,"reactivated after 159 days; EUR 105,102 moved in 30 days",Dormant account reactivation,RC06,79.4,DORMANT,High,True
+A0161,R02,C0123,2026-06-09,40288.75,"in EUR 40,289 / out EUR 39,183 within 3 days",Rapid in-out (pass-through),RC02,66.9,MULE,High,True
+A0162,R07,C0390,2026-06-09,10679.14,25 distinct payers in 7 days,Fan-in (many-to-one),RC07,54.1,NONE,Medium,False
+A0163,R02,C0087,2026-06-11,17752.2,"in EUR 17,752 / out EUR 30,383 within 3 days",Rapid in-out (pass-through),RC02,77.5,DORMANT,High,True
+A0164,R02,C0098,2026-06-11,17647.38,"in EUR 17,647 / out EUR 31,303 within 3 days",Rapid in-out (pass-through),RC02,79.4,DORMANT,High,True
+A0165,R05,C0140,2026-06-12,5378.29,"EUR 5,378 with FATF grey-list (Kenya) in 30 days",FATF high-risk jurisdiction,RC05,48.4,NONE,Medium,False
+A0166,R06,C0260,2026-06-12,7905.51,"reactivated after 162 days; EUR 7,906 moved in 30 days",Dormant account reactivation,RC06,43.5,NONE,Medium,False
+A0167,R01,C0398,2026-06-12,26821.9,3 cash deposits of EUR 8-10k in 30 days,Structuring: cash just under EUR 10k,RC01,62.2,NONE,High,False
+A0168,R02,C0313,2026-06-16,15927.84,"in EUR 15,928 / out EUR 14,669 within 3 days",Rapid in-out (pass-through),RC02,65.7,MULE,High,True
+A0169,R07,C0348,2026-06-20,13247.94,25 distinct payers in 7 days,Fan-in (many-to-one),RC07,53.8,NONE,Medium,False
+A0170,R05,C0394,2026-06-22,11540.12,"EUR 11,540 with FATF grey-list (Virgin Islands (UK)) in 30 days",FATF high-risk jurisdiction,RC05,54.9,HIGH_RISK_GEO,Medium,True
+A0171,R04,C0087,2026-06-30,49296.19,inflows 16.4x expected monthly turnover,Activity spike vs KYC profile,RC04,77.5,DORMANT,High,True
+A0172,R04,C0098,2026-06-30,55316.89,inflows 47.3x expected monthly turnover,Activity spike vs KYC profile,RC04,79.4,DORMANT,High,True
+A0173,R04,C0123,2026-06-30,42813.11,inflows 13.5x expected monthly turnover,Activity spike vs KYC profile,RC04,66.9,MULE,High,True
+A0174,R04,C0265,2026-06-30,67849.93,inflows 106.0x expected monthly turnover,Activity spike vs KYC profile,RC04,74.5,DORMANT,High,True
+A0175,R04,C0269,2026-06-30,46812.9,inflows 13.0x expected monthly turnover,Activity spike vs KYC profile,RC04,72.4,DORMANT,High,True
+A0176,R04,C0313,2026-06-30,16824.24,inflows 11.1x expected monthly turnover,Activity spike vs KYC profile,RC04,65.7,MULE,High,True

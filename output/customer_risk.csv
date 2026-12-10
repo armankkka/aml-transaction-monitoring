@@ -1,0 +1,401 @@
+customer_id,name,segment,occupation,residence_country,kyc_risk_rating,expected_monthly_turnover,typology,rules_hit,n_alerts,anomaly_score,anomaly_pct,rule_points,risk_score,risk_band,reason_codes,is_suspicious
+C0098,Marta Byrne,Individual,Student,IE,Low,1170.0,DORMANT,R02;R04;R06,3,0.70174659295105,0.9775,50,79.4,High,"RC02, RC04, RC06",True
+C0230,Piotr Daly,Individual,Student,NG,Medium,1010.0,MULE,R02;R04,4,0.6774597082868878,0.945,40,78.6,High,"RC02, RC04",True
+C0382,Willow Restaurant Group Ltd,Business,Restaurant / cafe,GB,Medium,56990.0,SPIKE,R02;R04,2,0.6420037039486123,0.91,40,77.8,High,"RC02, RC04",True
+C0030,Chen Kelly,Individual,Employee,IE,Low,2050.0,DORMANT,R02;R04;R06,3,0.6402882140488034,0.9075,50,77.7,High,"RC02, RC04, RC06",True
+C0087,Tomas Fitzgerald,Individual,Retired,IE,Low,3010.0,DORMANT,R02;R04;R06,3,0.6338654972451406,0.9,50,77.5,High,"RC02, RC04, RC06",True
+C0048,Cian O'Connor,Individual,Employee,IE,Low,3660.0,FAN_IN,R02;R04;R07,3,0.6109668871424156,0.87,50,76.8,High,"RC02, RC04, RC07",True
+C0094,Grace Quinn,Individual,Employee,IE,Low,3010.0,FAN_IN,R02;R04;R07,3,0.5519858583602933,0.7975,50,74.9,High,"RC02, RC04, RC07",True
+C0265,Sofia Kowalski,Individual,Unemployed,SK,Medium,640.0,DORMANT,R04;R06,2,0.7104093032150863,0.98,35,74.5,High,"RC04, RC06",True
+C0050,Daniel Nolan,Individual,Retired,CN,Medium,1870.0,HIGH_RISK_GEO,R04;R05,3,0.7012066599661366,0.975,35,74.4,High,"RC04, RC05",True
+C0057,Wei O'Brien,Individual,Self-employed,BR,Medium,4400.0,DORMANT,R04;R06,2,0.6557446629022772,0.925,35,73.1,High,"RC04, RC06",True
+C0269,Wei Garcia,Individual,Employee,KZ,Medium,3610.0,DORMANT,R04;R06,2,0.6338158708505033,0.8975,35,72.4,High,"RC04, RC06",True
+C0340,Willow Money & Co,Business,Money service business,IE,High,118820.0,NONE,R01,1,0.6098594723859614,0.8675,25,71.7,High,RC01,False
+C0116,Darragh Brennan,Individual,Student,IE,Low,990.0,STRUCTURING,R01;R04,2,0.7600612893932679,1.0,40,70.0,High,"RC01, RC04",True
+C0051,Ivana Walsh,Individual,Retired,IE,Low,2320.0,STRUCTURING,R01;R04,3,0.734857267540062,0.995,40,69.9,High,"RC01, RC04",True
+C0019,Elena Nolan,Individual,Employee,IE,Low,1750.0,STRUCTURING,R01;R04,3,0.7345772055566109,0.9925,40,69.8,High,"RC01, RC04",True
+C0190,Anna Lynch,Individual,Employee,SK,Low,2420.0,STRUCTURING,R01;R04,2,0.7287073930027809,0.99,40,69.8,High,"RC01, RC04",True
+C0156,Ana Moran,Individual,Employee,IE,Low,2960.0,STRUCTURING,R01;R04,3,0.7204704157962413,0.9875,40,69.7,High,"RC01, RC04",True
+C0099,Lukas Doyle,Individual,Employee,IE,Low,3120.0,STRUCTURING,R01;R04,3,0.6841035162376833,0.965,40,69.1,High,"RC01, RC04",True
+C0082,Wei Smith,Individual,Student,IE,Low,960.0,MULE,R02;R04,2,0.6391964328850105,0.905,40,67.6,High,"RC02, RC04",True
+C0055,Ravi Horvath,Individual,Retired,ES,Low,1980.0,MULE,R02;R04,2,0.6383146582296637,0.9025,40,67.6,High,"RC02, RC04",True
+C0076,Piotr O'Brien,Individual,Employee,IE,Low,2200.0,MULE,R02;R04,2,0.6289346486009718,0.895,40,67.4,High,"RC02, RC04",True
+C0123,Ravi Kowalski,Individual,Employee,IE,Low,3180.0,MULE,R02;R04,6,0.6136561185910758,0.875,40,66.9,High,"RC02, RC04",True
+C0217,Darragh Moran,Individual,Retired,IE,Low,2710.0,MULE,R02;R04,4,0.6012880257567131,0.8575,40,66.4,High,"RC02, RC04",True
+C0343,Liffey Construction Ltd,Business,Construction,IE,Low,106340.0,SPIKE,R02;R04,2,0.5872591861501726,0.84,40,66.0,High,"RC02, RC04",True
+C0309,Ivana Doyle,Individual,Employee,IE,Low,3400.0,MULE,R02;R04,4,0.5864918842241501,0.8325,40,65.8,High,"RC02, RC04",True
+C0313,Wei Horvath,Individual,Student,IE,Low,1510.0,MULE,R02;R04,2,0.5843990103380763,0.8275,40,65.7,High,"RC02, RC04",True
+C0191,Tomas Lynch,Individual,Self-employed,IE,Low,4140.0,MULE,R02;R04,3,0.5793221873361242,0.8225,40,65.6,High,"RC02, RC04",True
+C0128,Niamh O'Brien,Individual,Employee,IE,Low,4540.0,SPIKE,R02;R04,2,0.5755274314604057,0.8175,40,65.4,High,"RC02, RC04",True
+C0378,Liffey Professional Ltd,Business,Professional services,IE,Low,61240.0,SPIKE,R02;R04,2,0.5745241250906594,0.8125,40,65.3,High,"RC02, RC04",True
+C0017,Aisling O'Brien,Individual,Employee,IE,Low,2260.0,MULE,R02;R04,2,0.5607060292044983,0.805,40,65.1,High,"RC02, RC04",True
+C0118,Joao Silva,Individual,Retired,IE,Low,3410.0,SPIKE,R02;R04,2,0.5533737649681347,0.8,40,65.0,High,"RC02, RC04",True
+C0149,Ravi Brennan,Individual,Employee,IN,Medium,2510.0,ROUND,R03;R04,2,0.714362620865898,0.9825,25,64.6,High,"RC03, RC04",True
+C0279,Darragh Silva,Individual,Self-employed,GB,Low,4190.0,MULE,R02;R04,2,0.5374803982270541,0.7825,40,64.6,High,"RC02, RC04",True
+C0105,Cian Garcia,Individual,Employee,ES,Low,3870.0,HIGH_RISK_GEO,R04;R05,6,0.6931061927844496,0.97,35,64.2,High,"RC04, RC05",True
+C0211,Daniel Daly,Individual,Employee,IE,Low,3300.0,MULE,R02;R04,2,0.5274895789943119,0.7675,40,64.2,High,"RC02, RC04",True
+C0375,Beacon Money Group Ltd,Business,Money service business,IE,High,128850.0,HIGH_RISK_GEO,R05,4,0.516700097629146,0.7575,20,63.9,High,RC05,True
+C0153,Aisling Doyle,Individual,Employee,IE,Low,1330.0,FAN_IN,R04;R07,2,0.6806804699499672,0.955,35,63.9,High,"RC04, RC07",True
+C0295,Lukas Fitzgerald,Individual,Student,IE,Low,830.0,FAN_IN,R04;R07,2,0.6775838994265908,0.9475,35,63.7,High,"RC04, RC07",True
+C0078,Emma Horvath,Individual,Self-employed,BR,Medium,5150.0,ROUND,R03;R04,2,0.6769069909918065,0.9425,25,63.6,High,"RC03, RC04",True
+C0291,Conor Silva,Individual,Employee,IE,Low,4580.0,HIGH_RISK_GEO,R04;R05,5,0.6701011747662586,0.9375,35,63.4,High,"RC04, RC05",True
+C0341,Shannon Retail & Co,Business,Retail shop,IE,Medium,25760.0,NONE,R01,1,0.66503554857262,0.93,25,63.2,High,RC01,False
+C0200,Ivana Garcia,Individual,Student,SK,Low,1690.0,FAN_IN,R04;R07,2,0.6579711143348238,0.9275,35,63.2,High,"RC04, RC07",True
+C0110,Tomas Novak,Individual,Employee,IE,Low,2890.0,DORMANT,R04;R06,2,0.6471987856667513,0.92,35,63.0,High,"RC04, RC06",True
+C0325,Copper Car & Co,Business,Car wash,GB,Medium,21520.0,NONE,R01,1,0.6438292493326163,0.915,25,62.9,High,RC01,False
+C0354,Celtic Restaurant Trading Ltd,Business,Restaurant / cafe,IE,Medium,64360.0,NONE,R01,2,0.6249274330345435,0.8925,25,62.3,High,RC01,False
+C0398,Granite Retail Ltd,Business,Retail shop,IE,Medium,49400.0,NONE,R01,4,0.6226134051729736,0.89,25,62.2,High,RC01,False
+C0301,Lukas O'Brien,Individual,Employee,IE,Low,2320.0,FAN_IN,R04;R07,2,0.6221976067013889,0.8875,35,62.2,High,"RC04, RC07",True
+C0353,Beacon Retail Trading Ltd,Business,Retail shop,IE,Medium,17870.0,ROUND,R03;R04,2,0.6145357912306226,0.885,25,62.1,High,"RC03, RC04",True
+C0289,Jack Ryan,Individual,Healthcare worker,IE,Low,3230.0,FAN_IN,R04;R07,3,0.6140194615448479,0.88,35,62.0,High,"RC04, RC07",True
+C0385,Harbour Car & Co,Business,Car wash,DE,Medium,20820.0,ROUND,R03;R04,2,0.6053568811912072,0.865,25,61.6,High,"RC03, RC04",True
+C0024,Ciara O'Brien,Individual,Retired,IE,Low,6100.0,FAN_IN,R04;R07,2,0.5995562420159917,0.855,35,61.4,High,"RC04, RC07",True
+C0244,Daniel Ryan,Individual,Employee,PL,Low,4150.0,DORMANT,R04;R06,2,0.5947507838980075,0.85,35,61.2,High,"RC04, RC06",True
+C0152,Sofia Nolan,Individual,Healthcare worker,CN,Medium,2580.0,NONE,R06,1,0.587458559057481,0.8425,20,56.1,Medium,RC06,False
+C0394,Atlantic Retail Group Ltd,Business,Retail shop,IE,Medium,45530.0,HIGH_RISK_GEO,R05,2,0.5493045853068315,0.795,20,54.9,Medium,RC05,True
+C0021,Conor Horvath,Individual,Student,IE,Low,960.0,ROUND,R03;R04,2,0.7378383991202938,0.9975,25,54.9,Medium,"RC03, RC04",True
+C0206,Conor Kowalski,Individual,Employee,IE,Low,3090.0,ROUND,R03;R04,2,0.7165566685301252,0.985,25,54.6,Medium,"RC03, RC04",True
+C0368,Beacon Money Ltd,Business,Money service business,IE,High,82470.0,ROUND,R03,1,0.5312098116002946,0.7775,10,54.4,Medium,RC03,True
+C0016,Ravi Smith,Individual,Employee,IE,Low,3090.0,ROUND,R03;R04,2,0.6943864108388087,0.9725,25,54.3,Medium,"RC03, RC04",True
+C0390,Clover Restaurant Trading Ltd,Business,Restaurant / cafe,IE,Medium,32960.0,NONE,R07,1,0.5250806359329128,0.765,20,54.1,Medium,RC07,False
+C0332,Emerald Car Trading Ltd,Business,Car wash,IE,Medium,14320.0,NONE,R07,1,0.5218302684918628,0.76,20,54.0,Medium,RC07,False
+C0266,Darragh O'Connor,Individual,Retired,IN,Medium,2310.0,NONE,R04,1,0.6807833186490908,0.9575,15,53.9,Medium,RC04,False
+C0386,Atlantic Restaurant Trading Ltd,Business,Restaurant / cafe,GB,Medium,87080.0,NONE,R07,1,0.5095578158272108,0.7525,20,53.8,Medium,RC07,False
+C0130,Jack O'Connor,Individual,Retired,IN,Medium,1540.0,NONE,R04,1,0.6784339434601608,0.95,15,53.8,Medium,RC04,False
+C0348,Corrib Retail Ltd,Business,Retail shop,IE,Medium,49700.0,NONE,R07,1,0.50343586053333,0.75,20,53.8,Medium,RC07,False
+C0380,Copper Professional Group Ltd,Business,Professional services,IE,Low,44940.0,STRUCTURING,R01,1,0.6141718362744305,0.8825,25,52.1,Medium,RC01,True
+C0159,Sean Moran,Individual,Employee,IN,Medium,2620.0,SPIKE,R04,1,0.5361730283487675,0.78,15,49.5,Medium,RC04,True
+C0275,Emma Walsh,Individual,Employee,BR,Medium,3860.0,SPIKE,R04,1,0.5278394692154117,0.77,15,49.2,Medium,RC04,True
+C0140,Aisling Murphy,Individual,Student,ES,Low,980.0,NONE,R05,1,0.6685669056559241,0.935,20,48.4,Medium,RC05,False
+C0114,Aisling Horvath,Individual,Employee,IE,Low,2860.0,HIGH_RISK_GEO,R05,1,0.651335645332842,0.9225,20,48.1,Medium,RC05,True
+C0083,Saoirse Silva,Individual,Student,IE,Low,2230.0,NONE,R06,1,0.6463833647322448,0.9175,20,47.9,Medium,RC06,False
+C0256,Saoirse Silva,Individual,Retired,SK,Low,1770.0,NONE,R06,1,0.61376655051781,0.8775,20,46.9,Medium,RC06,False
+C0252,Ivana Doyle,Individual,Healthcare worker,IE,Low,2280.0,NONE,R06,1,0.6026081552242275,0.86,20,46.5,Medium,RC06,False
+C0131,Ivana Quinn,Individual,Employee,IE,Low,4000.0,NONE,R06,1,0.5953629771565538,0.8525,20,46.3,Medium,RC06,False
+C0389,Shannon Car & Co,Business,Car wash,IE,Medium,24910.0,ROUND,R03,1,0.5868987429224634,0.8375,10,45.9,Medium,RC03,True
+C0224,Mateo Nowak,Individual,Employee,IE,Low,2120.0,NONE,R05,1,0.5425484373976424,0.7875,20,44.7,Medium,RC05,False
+C0025,Daniel O'Connor,Individual,Employee,IE,Low,2770.0,NONE,R05,1,0.530686881939447,0.775,20,44.4,Medium,RC05,False
+C0284,Ana Kowalski,Individual,Employee,GB,Low,3530.0,NONE,R04,1,0.6854678595002347,0.9675,15,44.2,Medium,RC04,False
+C0108,Elena Murphy,Individual,Retired,IE,Low,1770.0,NONE,R04,1,0.6820933235839844,0.9625,15,44.1,Medium,RC04,False
+C0047,Darragh Li,Individual,Employee,GB,Low,2490.0,STRUCTURING,R04,1,0.6808927677598454,0.96,15,44.0,Medium,RC04,True
+C0322,Liffey Import Ltd,Business,Import / export,IE,Medium,80610.0,ROUND,R03,1,0.514174439828138,0.755,10,43.9,Medium,RC03,True
+C0286,Mateo Quinn,Individual,Self-employed,IE,Low,2660.0,NONE,R04,1,0.678458517346277,0.9525,15,43.8,Medium,RC04,False
+C0260,Grace Nolan,Individual,Healthcare worker,ES,Low,5540.0,NONE,R06,1,0.4929900052117767,0.74,20,43.5,Medium,RC06,False
+C0026,Aoife Nolan,Individual,Retired,IE,Low,1530.0,STRUCTURING,R04,1,0.6768277697454668,0.94,15,43.5,Medium,RC04,True
+C0070,Elena Walsh,Individual,Employee,LT,Low,4260.0,NONE,R04,1,0.6659555868625171,0.9325,15,43.3,Medium,RC04,False
+C0351,Summit Construction Ltd,Business,Construction,IE,Low,88990.0,NONE,R07,1,0.48264093506811045,0.725,20,43.1,Medium,RC07,False
+C0251,Ana Brennan,Individual,Employee,IE,Low,4740.0,NONE,R05,1,0.47924145658738065,0.72,20,43.0,Medium,RC05,False
+C0003,Marta Quinn,Individual,Self-employed,IE,Low,3330.0,STRUCTURING,R04,1,0.6421366964870256,0.9125,15,42.8,Medium,RC04,True
+C0113,Piotr Walsh,Individual,Employee,IE,Low,2170.0,FAN_IN,R04,1,0.5883452202839414,0.845,15,41.1,Medium,RC04,True
+C0132,Joao McCarthy,Individual,Employee,IE,Low,3610.0,SPIKE,R04,1,0.5801605221825625,0.825,15,40.6,Medium,RC04,True
+C0186,Aisling Walsh,Individual,Employee,ES,Low,3270.0,SPIKE,R04,1,0.5462105915176093,0.79,15,39.8,Medium,RC04,True
+C0321,Atlantic Restaurant Services Ltd,Business,Restaurant / cafe,IE,Medium,31010.0,NONE,,0,0.6110442388429979,0.8725,0,36.8,Medium,,False
+C0294,Ciara Kelly,Individual,Company director,IE,Medium,6480.0,NONE,,0,0.5462811053820577,0.7925,0,34.8,Low,,False
+C0142,Mateo Fitzgerald,Individual,Employee,IN,Medium,2130.0,NONE,,0,0.5285474426778406,0.7725,0,34.3,Low,,False
+C0371,Summit Restaurant & Co,Business,Restaurant / cafe,IE,Medium,45270.0,STRUCTURING,,0,0.5032710473442209,0.7475,0,33.7,Low,,True
+C0120,Sofia Li,Individual,Unemployed,IE,Medium,1120.0,NONE,,0,0.5011116597360146,0.745,0,33.6,Low,,False
+C0065,Aoife Smith,Individual,Company director,NG,High,10930.0,NONE,,0,0.37721767091273567,0.335,0,33.4,Low,,False
+C0399,Oak Car & Co,Business,Car wash,IE,Medium,8370.0,NONE,,0,0.4840618524665075,0.7325,0,33.3,Low,,False
+C0370,Kestrel Import Ltd,Business,Import / export,IE,Medium,105300.0,NONE,,0,0.48275960167934023,0.7275,0,33.2,Low,,False
+C0369,Copper Retail Services Ltd,Business,Retail shop,IE,Medium,24820.0,NONE,,0,0.4828107317076206,0.73,0,33.2,Low,,False
+C0331,Oak Restaurant Ltd,Business,Restaurant / cafe,IE,Medium,32740.0,NONE,,0,0.4796285020311952,0.7225,0,33.1,Low,,False
+C0344,Clover Retail Services Ltd,Business,Retail shop,IE,Medium,22700.0,NONE,,0,0.4716944318971419,0.71,0,32.8,Low,,False
+C0115,Darragh Doyle,Individual,Student,IN,Medium,500.0,NONE,,0,0.47311263097970946,0.7125,0,32.8,Low,,False
+C0323,Corrib Retail Services Ltd,Business,Retail shop,IE,Medium,32460.0,NONE,,0,0.4709431223726645,0.7075,0,32.7,Low,,False
+C0360,Clover Retail & Co,Business,Retail shop,IE,Medium,46150.0,NONE,,0,0.4679668548626143,0.7025,0,32.6,Low,,False
+C0361,Phoenix Retail Services Ltd,Business,Retail shop,IE,Medium,82260.0,NONE,,0,0.46475526079374213,0.7,0,32.5,Low,,False
+C0367,Granite Restaurant Group Ltd,Business,Restaurant / cafe,GB,Medium,55110.0,NONE,,0,0.4614286879980657,0.6975,0,32.4,Low,,False
+C0339,Willow Restaurant Group Ltd,Business,Restaurant / cafe,IE,Medium,51620.0,NONE,,0,0.4550009223675653,0.6875,0,32.2,Low,,False
+C0334,Celtic Restaurant Ltd,Business,Restaurant / cafe,IE,Medium,53330.0,NONE,,0,0.457722080965048,0.69,0,32.2,Low,,False
+C0364,Beacon Restaurant Trading Ltd,Business,Restaurant / cafe,IE,Medium,35290.0,NONE,,0,0.45377991496151654,0.6825,0,32.1,Low,,False
+C0324,Corrib Retail & Co,Business,Retail shop,IE,Medium,47190.0,NONE,,0,0.45391983527058294,0.685,0,32.1,Low,,False
+C0352,Willow Restaurant Ltd,Business,Restaurant / cafe,IE,Medium,41060.0,NONE,,0,0.45125287699344707,0.675,0,31.9,Low,,False
+C0365,Summit Restaurant Services Ltd,Business,Restaurant / cafe,IE,Medium,58130.0,NONE,,0,0.4512738463032904,0.6775,0,31.9,Low,,False
+C0383,Granite Retail Group Ltd,Business,Retail shop,IE,Medium,55540.0,NONE,,0,0.44950152921653214,0.67,0,31.8,Low,,False
+C0346,Granite Retail Group Ltd,Business,Retail shop,IE,Medium,26840.0,NONE,,0,0.45000756625711213,0.6725,0,31.8,Low,,False
+C0359,Kestrel Restaurant Services Ltd,Business,Restaurant / cafe,IE,Medium,53410.0,NONE,,0,0.4468648031781383,0.6675,0,31.7,Low,,False
+C0396,Liffey Restaurant Trading Ltd,Business,Restaurant / cafe,NL,Medium,60260.0,NONE,,0,0.44434807952013533,0.655,0,31.4,Low,,False
+C0377,Clover Car & Co,Business,Car wash,IE,Medium,13760.0,NONE,,0,0.44400908829862373,0.6525,0,31.3,Low,,False
+C0327,Lantern Restaurant Group Ltd,Business,Restaurant / cafe,IE,Medium,66810.0,NONE,,0,0.4432488311156346,0.6475,0,31.2,Low,,False
+C0305,Wei Byrne,Individual,Employee,IE,High,1790.0,NONE,,0,0.3652198439144162,0.24,0,31.0,Low,,False
+C0393,Copper Retail & Co,Business,Retail shop,IE,Medium,34570.0,NONE,,0,0.44119976847915204,0.6375,0,30.9,Low,,False
+C0349,Emerald Retail Group Ltd,Business,Retail shop,IE,Medium,46600.0,NONE,,0,0.44090769287316756,0.6325,0,30.8,Low,,False
+C0347,Phoenix Retail Trading Ltd,Business,Retail shop,IE,Medium,23450.0,NONE,,0,0.4395604371613886,0.63,0,30.8,Low,,False
+C0189,Anna McCarthy,Individual,Company director,IE,Medium,11160.0,HIGH_RISK_GEO,,0,0.43903124443742747,0.6275,0,30.7,Low,,True
+C0400,Northside Retail & Co,Business,Retail shop,IE,Medium,26800.0,NONE,,0,0.4353675475221069,0.6225,0,30.6,Low,,False
+C0384,Willow Restaurant Trading Ltd,Business,Restaurant / cafe,IE,Medium,53190.0,NONE,,0,0.43224769892200926,0.6175,0,30.4,Low,,False
+C0395,Corrib Restaurant Services Ltd,Business,Restaurant / cafe,IE,Medium,26140.0,NONE,,0,0.4299967085355141,0.61,0,30.2,Low,,False
+C0330,Clover Retail Services Ltd,Business,Retail shop,DE,Medium,39280.0,NONE,,0,0.4291939885328588,0.605,0,30.1,Low,,False
+C0064,Liam Garcia,Individual,Self-employed,BR,Medium,4830.0,NONE,,0,0.4277235688513679,0.5975,0,29.9,Low,,False
+C0350,Corrib Import Services Ltd,Business,Import / export,NL,Medium,219270.0,NONE,,0,0.4246772733539784,0.5925,0,29.8,Low,,False
+C0037,Lukas Walsh,Individual,Employee,BR,Medium,2700.0,NONE,,0,0.42022005187650824,0.5825,0,29.6,Low,,False
+C0222,Daniel Fitzgerald,Individual,Unemployed,IE,Medium,570.0,NONE,,0,0.418204668066522,0.565,0,29.1,Low,,False
+C0144,Elena O'Brien,Individual,Student,IN,Medium,690.0,NONE,,0,0.4151469238942035,0.555,0,28.9,Low,,False
+C0233,Darragh Kelly,Individual,Employee,NG,Medium,4330.0,NONE,,0,0.41263721021517474,0.545,0,28.6,Low,,False
+C0172,Wei Li,Individual,Self-employed,IN,Medium,6000.0,NONE,,0,0.4097097971414121,0.5225,0,28.1,Low,,False
+C0234,Saoirse O'Brien,Individual,Unemployed,GB,Medium,1120.0,NONE,,0,0.4092151510500081,0.5175,0,27.9,Low,,False
+C0304,Ola Kumar,Individual,Student,BR,Medium,1140.0,NONE,,0,0.4062745470718446,0.4975,0,27.4,Low,,False
+C0062,Ivana McCarthy,Individual,Self-employed,IN,Medium,4880.0,NONE,,0,0.40302796297504756,0.48,0,27.0,Low,,False
+C0280,Ana Doyle,Individual,Self-employed,IE,Low,2670.0,NONE,,0,0.6043851952454448,0.8625,0,26.6,Low,,False
+C0288,Oisin Kelly,Individual,Unemployed,PL,Medium,760.0,NONE,,0,0.40066657632258634,0.465,0,26.6,Low,,False
+C0184,Cian Walsh,Individual,Retired,LT,Low,1490.0,NONE,,0,0.5913150346522326,0.8475,0,26.2,Low,,False
+C0169,Priya McCarthy,Individual,Unemployed,IE,Medium,1030.0,NONE,,0,0.39500328386449524,0.44,0,26.0,Low,,False
+C0127,Ana Kelly,Individual,Employee,IE,High,3530.0,NONE,,0,0.3470418796446497,0.035,0,25.9,Low,,False
+C0278,Conor Horvath,Individual,Employee,PL,Low,3180.0,NONE,,0,0.5868985157200941,0.835,0,25.9,Low,,False
+C0060,Ivana Brennan,Individual,Student,ES,Low,1580.0,NONE,,0,0.585374296141769,0.83,0,25.8,Low,,False
+C0285,Ravi Fitzgerald,Individual,Company director,IE,Medium,8310.0,NONE,,0,0.3943570630485504,0.4325,0,25.8,Low,,False
+C0022,Ola Walsh,Individual,Employee,IE,Low,2110.0,NONE,,0,0.5772585214582212,0.82,0,25.5,Low,,False
+C0255,Grace Smith,Individual,Student,IE,Low,610.0,SPIKE,,0,0.5754921234911513,0.815,0,25.4,Low,,True
+C0213,Ola Kowalski,Individual,Employee,IE,Low,3280.0,NONE,,0,0.5730147474280588,0.81,0,25.2,Low,,False
+C0241,Daniel Ryan,Individual,Student,ES,Low,1960.0,HIGH_RISK_GEO,,0,0.5641927305084562,0.8075,0,25.2,Low,,True
+C0203,Oisin Kelly,Individual,Self-employed,IE,Low,2780.0,NONE,,0,0.5551840768719493,0.8025,0,25.1,Low,,False
+C0049,Roisin O'Brien,Individual,Student,SK,Low,990.0,NONE,,0,0.5406279994314126,0.785,0,24.6,Low,,False
+C0135,Emma Murphy,Individual,Company director,IE,Medium,16880.0,NONE,,0,0.3843463706642906,0.3775,0,24.4,Low,,False
+C0188,Daniel Horvath,Individual,Self-employed,KZ,Medium,6910.0,NONE,,0,0.3824280437064883,0.3675,0,24.2,Low,,False
+C0133,Ola Smith,Individual,Employee,PL,Low,5860.0,NONE,,0,0.5233085140869307,0.7625,0,24.1,Low,,False
+C0088,Priya Moran,Individual,Employee,KZ,Medium,3730.0,NONE,,0,0.37930297000889324,0.355,0,23.9,Low,,False
+C0035,Liam Ryan,Individual,Employee,IE,Low,4010.0,NONE,,0,0.4993023801490256,0.7425,0,23.6,Low,,False
+C0091,Joao Walsh,Individual,Company director,IE,Medium,7710.0,NONE,,0,0.37866004276643067,0.345,0,23.6,Low,,False
+C0164,Grace Walsh,Individual,Employee,BR,Medium,2130.0,NONE,,0,0.37856965210902266,0.3425,0,23.6,Low,,False
+C0040,Ivana Lynch,Individual,Healthcare worker,IE,Low,3090.0,NONE,,0,0.4888860312086265,0.735,0,23.4,Low,,False
+C0089,Sofia Kowalski,Individual,Self-employed,IE,Low,4370.0,NONE,,0,0.4918829099957677,0.7375,0,23.4,Low,,False
+C0274,Saoirse Lynch,Individual,Employee,IN,Medium,2800.0,NONE,,0,0.3767495227006018,0.33,0,23.2,Low,,False
+C0069,Aoife Petrov,Individual,Company director,IE,Medium,11740.0,NONE,,0,0.3751725157507282,0.32,0,23.0,Low,,False
+C0236,Saoirse Daly,Individual,Healthcare worker,PL,Low,1390.0,NONE,,0,0.4771557787189034,0.7175,0,22.9,Low,,False
+C0356,Emerald IT Group Ltd,Business,IT consultancy,IE,Low,81380.0,STRUCTURING,,0,0.47574342568762545,0.715,0,22.9,Low,,True
+C0058,Elena Lynch,Individual,Student,ES,Low,630.0,NONE,,0,0.4693761766656349,0.705,0,22.6,Low,,False
+C0036,Sofia Novak,Individual,Self-employed,IE,Low,4000.0,NONE,,0,0.4593419049967385,0.695,0,22.4,Low,,False
+C0176,Mateo Nolan,Individual,Self-employed,IE,Low,5580.0,NONE,,0,0.45817763227488784,0.6925,0,22.3,Low,,False
+C0216,Aisling Kowalski,Individual,Self-employed,IE,Low,3850.0,NONE,,0,0.45364189169584795,0.68,0,22.0,Low,,False
+C0272,Liam Kowalski,Individual,Company director,IE,Medium,9780.0,NONE,,0,0.36700341399498,0.2725,0,21.8,Low,,False
+C0126,Ivana McCarthy,Individual,Employee,BR,Medium,2150.0,NONE,,0,0.36687025257710193,0.27,0,21.8,Low,,False
+C0397,Phoenix Construction Group Ltd,Business,Construction,IE,Low,84250.0,NONE,,0,0.4450428563571062,0.6625,0,21.6,Low,,False
+C0137,Niamh Doyle,Individual,Student,IE,Low,480.0,NONE,,0,0.4457457933374453,0.665,0,21.6,Low,,False
+C0247,Ana Kelly,Individual,Student,CN,Medium,1530.0,NONE,,0,0.3665469293610747,0.265,0,21.6,Low,,False
+C0315,Liam Murphy,Individual,Student,IE,Low,720.0,NONE,,0,0.4448808557369085,0.66,0,21.5,Low,,False
+C0259,Piotr Kumar,Individual,Healthcare worker,IE,Low,1930.0,NONE,,0,0.4444020863980266,0.6575,0,21.4,Low,,False
+C0059,Priya Horvath,Individual,Employee,IE,Low,4790.0,NONE,,0,0.4439494901228135,0.65,0,21.2,Low,,False
+C0080,Marta Horvath,Individual,Student,IE,Low,670.0,NONE,,0,0.4423448560035071,0.6425,0,21.1,Low,,False
+C0201,Piotr Kumar,Individual,Student,IE,Low,630.0,NONE,,0,0.4426416346305368,0.645,0,21.1,Low,,False
+C0258,Aoife Silva,Individual,Employee,IE,Low,1590.0,NONE,,0,0.4414994292474153,0.64,0,21.0,Low,,False
+C0009,Joao Walsh,Individual,Self-employed,IE,Low,4610.0,NONE,,0,0.44110153696873355,0.635,0,20.9,Low,,False
+C0311,Ola Quinn,Individual,Student,IE,Low,1220.0,NONE,,0,0.4377295712748905,0.625,0,20.6,Low,,False
+C0319,Niamh Smith,Individual,Self-employed,IE,Low,3100.0,NONE,,0,0.4331859617092276,0.62,0,20.5,Low,,False
+C0333,Summit IT & Co,Business,IT consultancy,IE,Low,48870.0,HIGH_RISK_GEO,,0,0.43143991289468314,0.615,0,20.4,Low,,True
+C0372,Clover IT Services Ltd,Business,IT consultancy,IE,Low,43310.0,HIGH_RISK_GEO,,0,0.4313191884686266,0.6125,0,20.3,Low,,True
+C0373,Harbour IT Ltd,Business,IT consultancy,IE,Low,60300.0,NONE,,0,0.42969336621504317,0.6075,0,20.2,Low,,False
+C0041,Emma Lynch,Individual,Retired,IE,Low,2080.0,NONE,,0,0.42853752205483064,0.6025,0,20.1,Low,,False
+C0038,Anna Moran,Individual,Self-employed,IE,Low,3530.0,NONE,,0,0.4278701536061459,0.6,0,20.0,Low,,False
+C0014,Priya Lynch,Individual,Student,IE,Low,810.0,NONE,,0,0.4275601093589266,0.595,0,19.9,Low,,False
+C0023,Elena Nowak,Individual,Student,IE,Low,830.0,NONE,,0,0.4211543134610742,0.59,0,19.8,Low,,False
+C0020,Elena Fitzgerald,Individual,Employee,PL,Low,2660.0,NONE,,0,0.42067568993433513,0.5875,0,19.7,Low,,False
+C0318,Chen Byrne,Individual,Employee,IN,Medium,2810.0,NONE,,0,0.3600201583599775,0.1875,0,19.7,Low,,False
+C0387,Oak Construction Ltd,Business,Construction,IE,Low,99160.0,NONE,,0,0.42037013117062777,0.585,0,19.6,Low,,False
+C0329,Oak Online Services Ltd,Business,Online retailer,IE,Low,122730.0,NONE,,0,0.4202156835165406,0.58,0,19.5,Low,,False
+C0160,Marta Li,Individual,Student,IE,Low,920.0,NONE,,0,0.41991054150366713,0.5775,0,19.4,Low,,False
+C0376,Liffey IT Ltd,Business,IT consultancy,IE,Low,60290.0,NONE,,0,0.41887736210145304,0.575,0,19.4,Low,,False
+C0267,Aisling Doyle,Individual,Employee,NG,Medium,3390.0,NONE,,0,0.35882222725705176,0.175,0,19.4,Low,,False
+C0198,Darragh Horvath,Individual,Employee,IE,Low,3330.0,NONE,,0,0.4187610116837369,0.5725,0,19.3,Low,,False
+C0008,Conor McCarthy,Individual,Self-employed,SK,Low,4880.0,NONE,,0,0.41833414333952174,0.57,0,19.2,Low,,False
+C0039,Grace O'Brien,Individual,Student,IE,Low,970.0,NONE,,0,0.41823674164646474,0.5675,0,19.2,Low,,False
+C0134,Cian Walsh,Individual,Student,IE,Low,610.0,NONE,,0,0.41760790844996987,0.5625,0,19.1,Low,,False
+C0012,Daniel Doyle,Individual,Student,IE,Low,770.0,NONE,,0,0.41520460860335484,0.56,0,19.0,Low,,False
+C0362,Willow Professional Trading Ltd,Business,Professional services,GB,Low,56010.0,NONE,,0,0.41517035690471465,0.5575,0,18.9,Low,,False
+C0374,Willow Construction Group Ltd,Business,Construction,IE,Low,111220.0,NONE,,0,0.41317927526734366,0.55,0,18.8,Low,,False
+C0381,Harbour Construction Trading Ltd,Business,Construction,IE,Low,72430.0,NONE,,0,0.41373589283043677,0.5525,0,18.8,Low,,False
+C0174,Jack Murphy,Individual,Self-employed,IE,Low,7450.0,NONE,,0,0.4126726929291933,0.5475,0,18.7,Low,,False
+C0150,Sean Kumar,Individual,Student,IE,Low,990.0,NONE,,0,0.41229447809175884,0.5425,0,18.6,Low,,False
+C0056,Sean Ryan,Individual,Self-employed,IE,Low,4210.0,NONE,,0,0.4122478845011243,0.54,0,18.5,Low,,False
+C0357,Oak Online Group Ltd,Business,Online retailer,IE,Low,54520.0,NONE,,0,0.41217899374536854,0.5375,0,18.4,Low,,False
+C0308,Cian Nolan,Individual,Employee,IE,Low,3240.0,NONE,,0,0.41162173404466157,0.535,0,18.4,Low,,False
+C0154,Priya Byrne,Individual,Student,IE,Low,810.0,NONE,,0,0.4107498802605951,0.5325,0,18.3,Low,,False
+C0358,Summit Professional Group Ltd,Business,Professional services,IE,Low,37810.0,NONE,,0,0.410286017194247,0.53,0,18.2,Low,,False
+C0281,Oisin Kowalski,Individual,Student,LT,Low,750.0,NONE,,0,0.41009476169898174,0.5275,0,18.2,Low,,False
+C0388,Copper Professional & Co,Business,Professional services,IE,Low,28760.0,NONE,,0,0.40987639505014534,0.525,0,18.1,Low,,False
+C0261,Elena Kumar,Individual,Employee,IE,Low,3570.0,NONE,,0,0.40957437513714984,0.52,0,18.0,Low,,False
+C0338,Lantern Construction Trading Ltd,Business,Construction,IE,Low,55910.0,NONE,,0,0.40904499538541866,0.515,0,17.9,Low,,False
+C0162,Marta Walsh,Individual,Employee,IN,Medium,4360.0,NONE,,0,0.35398173926259996,0.115,0,17.9,Low,,False
+C0219,Ciara Murphy,Individual,Student,PL,Low,420.0,NONE,,0,0.40864267591054304,0.5125,0,17.8,Low,,False
+C0282,Emma Li,Individual,Self-employed,IE,Low,5160.0,NONE,,0,0.40788929443542843,0.51,0,17.8,Low,,False
+C0054,Daniel Moran,Individual,Employee,IN,Medium,5870.0,NONE,,0,0.35332517913389827,0.1125,0,17.8,Low,,False
+C0181,Darragh Brennan,Individual,Self-employed,LT,Low,10590.0,NONE,,0,0.40757182637269346,0.5075,0,17.7,Low,,False
+C0336,Atlantic IT Group Ltd,Business,IT consultancy,IE,Low,64740.0,NONE,,0,0.40739147655471436,0.505,0,17.6,Low,,False
+C0147,Wei Moran,Individual,Student,IE,Low,1240.0,NONE,,0,0.40717164319876137,0.5025,0,17.6,Low,,False
+C0355,Beacon Construction Trading Ltd,Business,Construction,IE,Low,96360.0,NONE,,0,0.4065899617270639,0.5,0,17.5,Low,,False
+C0268,Sofia Lynch,Individual,Employee,LT,Low,3190.0,NONE,,0,0.40586584412793053,0.495,0,17.4,Low,,False
+C0042,Jack Kowalski,Individual,Student,IE,Low,1330.0,NONE,,0,0.4054002892512437,0.4925,0,17.3,Low,,False
+C0151,Ola Kumar,Individual,Self-employed,IE,Low,4480.0,NONE,,0,0.4051444583593098,0.49,0,17.2,Low,,False
+C0100,Tomas Daly,Individual,Student,IE,Low,1390.0,NONE,,0,0.40473528880809917,0.4875,0,17.2,Low,,False
+C0010,Emma Lynch,Individual,Self-employed,IE,Low,3600.0,NONE,,0,0.40421290926403264,0.485,0,17.1,Low,,False
+C0328,Atlantic Online Ltd,Business,Online retailer,IE,Low,90450.0,NONE,,0,0.4037868086949071,0.4825,0,17.1,Low,,False
+C0231,Marta Kelly,Individual,Healthcare worker,BR,Medium,2420.0,NONE,,0,0.3506357159802978,0.0825,0,17.1,Low,,False
+C0342,Emerald IT & Co,Business,IT consultancy,IE,Low,59790.0,NONE,,0,0.40291336279387857,0.4775,0,16.9,Low,,False
+C0337,Lantern IT & Co,Business,IT consultancy,IE,Low,54930.0,NONE,,0,0.40289614757950964,0.475,0,16.9,Low,,False
+C0239,Marta Li,Individual,Employee,BR,Medium,1950.0,NONE,,0,0.3500261895968065,0.07,0,16.8,Low,,False
+C0229,Darragh Fitzgerald,Individual,Self-employed,IE,Low,3400.0,NONE,,0,0.4013074847747807,0.4725,0,16.8,Low,,False
+C0345,Atlantic IT Services Ltd,Business,IT consultancy,GB,Low,75580.0,NONE,,0,0.40128825135039287,0.47,0,16.8,Low,,False
+C0310,Conor Li,Individual,Company director,IE,Medium,4300.0,NONE,,0,0.35007098668407416,0.0725,0,16.8,Low,,False
+C0145,Lukas Brennan,Individual,Employee,IE,Low,6230.0,NONE,,0,0.4009970447310359,0.4675,0,16.7,Low,,False
+C0366,Beacon Professional Trading Ltd,Business,Professional services,IE,Low,37660.0,NONE,,0,0.4003770512351806,0.4625,0,16.6,Low,,False
+C0392,Emerald Professional & Co,Business,Professional services,IE,Low,50990.0,NONE,,0,0.3994979224120336,0.46,0,16.5,Low,,False
+C0178,Chen Murphy,Individual,Self-employed,IE,Low,4500.0,NONE,,0,0.3978599440959812,0.4575,0,16.4,Low,,False
+C0335,Copper IT Services Ltd,Business,IT consultancy,IE,Low,53890.0,NONE,,0,0.39757578149781303,0.455,0,16.4,Low,,False
+C0028,Cian Murphy,Individual,Employee,IE,Low,6740.0,NONE,,0,0.3971619581070821,0.4525,0,16.3,Low,,False
+C0075,Priya Kelly,Individual,Student,IE,Low,1060.0,NONE,,0,0.3967083567676802,0.4475,0,16.2,Low,,False
+C0363,Emerald Construction Services Ltd,Business,Construction,IE,Low,139840.0,NONE,,0,0.3968978684818096,0.45,0,16.2,Low,,False
+C0226,Wei Byrne,Individual,Self-employed,IE,Low,4470.0,NONE,,0,0.3964120893506002,0.445,0,16.1,Low,,False
+C0317,Cian Silva,Individual,Student,IE,Low,1480.0,NONE,,0,0.39520799268355794,0.4425,0,16.1,Low,,False
+C0391,Northside IT Trading Ltd,Business,IT consultancy,IE,Low,60280.0,NONE,,0,0.39454570996269456,0.4375,0,15.9,Low,,False
+C0379,Liffey IT Ltd,Business,IT consultancy,IE,Low,104410.0,NONE,,0,0.3944262489841935,0.435,0,15.9,Low,,False
+C0101,Jack Daly,Individual,Self-employed,LT,Low,3090.0,NONE,,0,0.39411548715871925,0.43,0,15.8,Low,,False
+C0085,Marta Kumar,Individual,Retired,IE,Low,2780.0,NONE,,0,0.39314093866121697,0.4275,0,15.7,Low,,False
+C0155,Ivana Doyle,Individual,Self-employed,IE,Low,5160.0,NONE,,0,0.392942803458364,0.425,0,15.6,Low,,False
+C0246,Priya Kumar,Individual,Employee,IE,Low,3630.0,NONE,,0,0.39246697251768303,0.4225,0,15.6,Low,,False
+C0106,Aisling Kelly,Individual,Employee,IE,Low,3470.0,NONE,,0,0.39245053182392364,0.42,0,15.5,Low,,False
+C0011,Joao Kumar,Individual,Self-employed,IE,Low,4000.0,NONE,,0,0.3915896244534884,0.415,0,15.4,Low,,False
+C0326,Clover Construction & Co,Business,Construction,IE,Low,128850.0,NONE,,0,0.3919093250914999,0.4175,0,15.4,Low,,False
+C0253,Anna Li,Individual,Employee,IN,Medium,3590.0,NONE,,0,0.3452418480785918,0.0125,0,15.3,Low,,False
+C0139,Chen Smith,Individual,Self-employed,IE,Low,4300.0,NONE,,0,0.3911524076294261,0.4125,0,15.3,Low,,False
+C0290,Anna Moran,Individual,Employee,PL,Low,3360.0,NONE,,0,0.39079236413583623,0.4075,0,15.2,Low,,False
+C0097,Wei Kumar,Individual,Employee,IE,Low,2340.0,NONE,,0,0.39101663356992683,0.41,0,15.2,Low,,False
+C0180,Daniel O'Connor,Individual,Employee,IN,Medium,3870.0,NONE,,0,0.3419533052632373,0.005,0,15.1,Low,,False
+C0177,Ivana O'Connor,Individual,Student,IE,Low,1300.0,NONE,,0,0.38837373255897517,0.4025,0,15.1,Low,,False
+C0202,Liam Kowalski,Individual,Student,IE,Low,1040.0,NONE,,0,0.38944675588866573,0.405,0,15.1,Low,,False
+C0046,Saoirse Byrne,Individual,Employee,IE,Low,3770.0,NONE,,0,0.3881023393026054,0.4,0,15.0,Low,,False
+C0273,Darragh O'Brien,Individual,Self-employed,IE,Low,2740.0,NONE,,0,0.3868031826083658,0.3975,0,14.9,Low,,False
+C0077,Oisin Garcia,Individual,Student,IE,Low,1430.0,NONE,,0,0.38666353981638624,0.395,0,14.9,Low,,False
+C0270,Sofia O'Brien,Individual,Retired,IE,Low,1250.0,NONE,,0,0.3865230884939528,0.39,0,14.8,Low,,False
+C0254,Daniel Kumar,Individual,Employee,IE,Low,3410.0,NONE,,0,0.3865331188791191,0.3925,0,14.8,Low,,False
+C0006,Piotr Daly,Individual,Self-employed,IE,Low,3380.0,NONE,,0,0.3861757941408786,0.3875,0,14.7,Low,,False
+C0173,Elena Silva,Individual,Employee,IE,Low,3600.0,NONE,,0,0.3850905100699464,0.385,0,14.6,Low,,False
+C0292,Darragh Novak,Individual,Employee,IE,Low,2250.0,NONE,,0,0.38493770760006285,0.3825,0,14.6,Low,,False
+C0171,Piotr Moran,Individual,Employee,IE,Low,5070.0,NONE,,0,0.38463383719940175,0.38,0,14.5,Low,,False
+C0090,Tomas Byrne,Individual,Employee,SK,Low,5660.0,NONE,,0,0.3838711440714866,0.375,0,14.4,Low,,False
+C0232,Mateo Byrne,Individual,Retired,IE,Low,1840.0,NONE,,0,0.38384058698926093,0.3725,0,14.3,Low,,False
+C0210,Saoirse Kowalski,Individual,Employee,IE,Low,2620.0,NONE,,0,0.383385445057205,0.37,0,14.2,Low,,False
+C0299,Cian Doyle,Individual,Student,IE,Low,1640.0,NONE,,0,0.3811027971191003,0.3625,0,14.1,Low,,False
+C0044,Ravi Novak,Individual,Employee,IE,Low,5860.0,NONE,,0,0.3819472990632191,0.365,0,14.1,Low,,False
+C0320,Sofia Nowak,Individual,Employee,IE,Low,4120.0,NONE,,0,0.3802144656902995,0.36,0,14.0,Low,,False
+C0215,Piotr McCarthy,Individual,Student,IE,Low,890.0,NONE,,0,0.3795869516380481,0.3575,0,13.9,Low,,False
+C0227,Aisling Li,Individual,Employee,IE,Low,3060.0,NONE,,0,0.37905195345160736,0.3525,0,13.8,Low,,False
+C0103,Darragh Brennan,Individual,Self-employed,IE,Low,2520.0,NONE,,0,0.3789714981029425,0.35,0,13.8,Low,,False
+C0112,Chen Walsh,Individual,Employee,IE,Low,1750.0,NONE,,0,0.37885185786611075,0.3475,0,13.7,Low,,False
+C0027,Cian Petrov,Individual,Employee,PL,Low,3350.0,NONE,,0,0.3782590912246717,0.34,0,13.5,Low,,False
+C0109,Ana Petrov,Individual,Healthcare worker,IE,Low,1630.0,NONE,,0,0.37778757024554777,0.3375,0,13.4,Low,,False
+C0119,Emma Lynch,Individual,Healthcare worker,IE,Low,5010.0,NONE,,0,0.3770857280426562,0.3325,0,13.3,Low,,False
+C0293,Grace Byrne,Individual,Employee,IE,Low,4620.0,NONE,,0,0.3756143794728298,0.3275,0,13.2,Low,,False
+C0067,Aisling Silva,Individual,Employee,IE,Low,3730.0,NONE,,0,0.3755199128034819,0.325,0,13.1,Low,,False
+C0194,Ciara Fitzgerald,Individual,Employee,SK,Low,2920.0,NONE,,0,0.3753055952855241,0.3225,0,13.1,Low,,False
+C0205,Ravi Novak,Individual,Employee,IE,Low,2310.0,NONE,,0,0.3749184356435782,0.3175,0,12.9,Low,,False
+C0182,Joao Doyle,Individual,Self-employed,IE,Low,5260.0,NONE,,0,0.3741129700808149,0.315,0,12.9,Low,,False
+C0117,Liam Byrne,Individual,Employee,GB,Low,3660.0,NONE,,0,0.37402289908367986,0.3125,0,12.8,Low,,False
+C0072,Cian Kelly,Individual,Retired,ES,Low,1990.0,NONE,,0,0.37334566500376665,0.31,0,12.8,Low,,False
+C0053,Anna Nowak,Individual,Employee,IE,Low,2850.0,NONE,,0,0.373187257047783,0.3075,0,12.7,Low,,False
+C0092,Ravi Kumar,Individual,Employee,IE,Low,2300.0,NONE,,0,0.3723193052390469,0.3025,0,12.6,Low,,False
+C0166,Jack Horvath,Individual,Employee,IE,Low,1980.0,NONE,,0,0.3725755785772103,0.305,0,12.6,Low,,False
+C0271,Wei Kowalski,Individual,Employee,IE,Low,1950.0,NONE,,0,0.3719477786179691,0.3,0,12.5,Low,,False
+C0148,Anna Byrne,Individual,Employee,IE,Low,1620.0,NONE,,0,0.3716105987953944,0.2975,0,12.4,Low,,False
+C0063,Anna Byrne,Individual,Employee,IE,Low,4540.0,NONE,,0,0.37092585944254003,0.295,0,12.4,Low,,False
+C0143,Joao Nowak,Individual,Healthcare worker,IE,Low,5810.0,NONE,,0,0.3707618064890623,0.2925,0,12.3,Low,,False
+C0104,Roisin Daly,Individual,Employee,IE,Low,1720.0,NONE,,0,0.36982914178545195,0.2875,0,12.2,Low,,False
+C0163,Priya Li,Individual,Employee,IE,Low,1150.0,NONE,,0,0.3707376786198503,0.29,0,12.2,Low,,False
+C0214,Sofia McCarthy,Individual,Employee,IE,Low,5440.0,NONE,,0,0.3692271653598223,0.2825,0,12.1,Low,,False
+C0146,Joao Kowalski,Individual,Healthcare worker,IE,Low,11560.0,NONE,,0,0.36962493028721843,0.285,0,12.1,Low,,False
+C0013,Sean O'Connor,Individual,Retired,IE,Low,2620.0,NONE,,0,0.3683699181102751,0.28,0,12.0,Low,,False
+C0001,Joao Silva,Individual,Retired,GB,Low,3060.0,NONE,,0,0.36766647690596205,0.2775,0,11.9,Low,,False
+C0045,Ana Byrne,Individual,Healthcare worker,IE,Low,3630.0,NONE,,0,0.36711631519372145,0.275,0,11.9,Low,,False
+C0033,Ciara Quinn,Individual,Employee,IE,Low,2800.0,NONE,,0,0.3668076915983124,0.2675,0,11.7,Low,,False
+C0032,Roisin O'Brien,Individual,Employee,PL,Low,3410.0,NONE,,0,0.3664933396072127,0.2625,0,11.6,Low,,False
+C0228,Priya Moran,Individual,Employee,IE,Low,3700.0,NONE,,0,0.3663658048480702,0.26,0,11.5,Low,,False
+C0183,Jack Fitzgerald,Individual,Retired,IE,Low,2150.0,NONE,,0,0.3662992384821435,0.255,0,11.4,Low,,False
+C0300,Anna Smith,Individual,Employee,IE,Low,2570.0,NONE,,0,0.36636559723127055,0.2575,0,11.4,Low,,False
+C0212,Joao McCarthy,Individual,Employee,IE,Low,5510.0,NONE,,0,0.36611366231402565,0.2525,0,11.3,Low,,False
+C0277,Ana Fitzgerald,Individual,Healthcare worker,GB,Low,6630.0,NONE,,0,0.36578619734589873,0.25,0,11.2,Low,,False
+C0079,Niamh Walsh,Individual,Employee,IE,Low,3380.0,NONE,,0,0.36559691357999274,0.2475,0,11.2,Low,,False
+C0250,Ana Silva,Individual,Employee,ES,Low,3250.0,NONE,,0,0.36525970684966375,0.2425,0,11.1,Low,,False
+C0043,Priya O'Connor,Individual,Employee,IE,Low,2180.0,NONE,,0,0.36535413122752813,0.245,0,11.1,Low,,False
+C0303,Mateo Kumar,Individual,Healthcare worker,IE,Low,2570.0,NONE,,0,0.3651009010419035,0.235,0,10.9,Low,,False
+C0161,Grace Moran,Individual,Employee,IE,Low,3930.0,NONE,,0,0.36521250898580404,0.2375,0,10.9,Low,,False
+C0125,Priya O'Connor,Individual,Retired,IE,Low,990.0,NONE,,0,0.36455413677758525,0.23,0,10.8,Low,,False
+C0136,Ciara Fitzgerald,Individual,Healthcare worker,IE,Low,2600.0,NONE,,0,0.3649393838283828,0.2325,0,10.8,Low,,False
+C0306,Chen Brennan,Individual,Retired,IE,Low,1960.0,NONE,,0,0.3634934086707952,0.2275,0,10.7,Low,,False
+C0196,Jack Nowak,Individual,Employee,IE,Low,2650.0,NONE,,0,0.3633258450358398,0.2225,0,10.6,Low,,False
+C0204,Grace Nolan,Individual,Employee,IE,Low,4550.0,NONE,,0,0.3634698973385067,0.225,0,10.6,Low,,False
+C0187,Tomas Quinn,Individual,Employee,IE,Low,2900.0,NONE,,0,0.3628080121528517,0.22,0,10.5,Low,,False
+C0111,Ola McCarthy,Individual,Employee,PL,Low,4090.0,NONE,,0,0.36261848668151697,0.2175,0,10.4,Low,,False
+C0245,Wei Kumar,Individual,Employee,IE,Low,3110.0,NONE,,0,0.36238305518307895,0.215,0,10.4,Low,,False
+C0302,Elena Garcia,Individual,Retired,LT,Low,1400.0,NONE,,0,0.36237533715579023,0.2125,0,10.3,Low,,False
+C0124,Conor Li,Individual,Employee,IE,Low,1850.0,NONE,,0,0.3619545077239846,0.21,0,10.2,Low,,False
+C0185,Aisling Byrne,Individual,Employee,IE,Low,8550.0,NONE,,0,0.36139912322866713,0.2075,0,10.2,Low,,False
+C0208,Sean Moran,Individual,Healthcare worker,IE,Low,2350.0,NONE,,0,0.3613631032456771,0.205,0,10.1,Low,,False
+C0004,Emma Horvath,Individual,Retired,PL,Low,1730.0,NONE,,0,0.36091424359670843,0.2025,0,10.1,Low,,False
+C0052,Ola Horvath,Individual,Employee,IE,Low,2810.0,NONE,,0,0.36087997905087776,0.2,0,10.0,Low,,False
+C0240,Mateo Kelly,Individual,Employee,IE,Low,4080.0,NONE,,0,0.3602738901412349,0.195,0,9.9,Low,,False
+C0018,Sofia Daly,Individual,Employee,LT,Low,4140.0,NONE,,0,0.3608024849177515,0.1975,0,9.9,Low,,False
+C0061,Daniel Walsh,Individual,Employee,IE,Low,3640.0,NONE,,0,0.3602486774696693,0.1925,0,9.8,Low,,False
+C0129,Ravi Murphy,Individual,Retired,GB,Low,4130.0,NONE,,0,0.3601549573840601,0.19,0,9.8,Low,,False
+C0170,Jack Nolan,Individual,Employee,PL,Low,3950.0,NONE,,0,0.35990781979350295,0.1825,0,9.6,Low,,False
+C0237,Saoirse Kowalski,Individual,Employee,IE,Low,2190.0,NONE,,0,0.3599861950499778,0.185,0,9.6,Low,,False
+C0158,Wei Fitzgerald,Individual,Retired,IE,Low,2650.0,NONE,,0,0.3596085883712175,0.18,0,9.5,Low,,False
+C0314,Lukas Byrne,Individual,Employee,GB,Low,2020.0,NONE,,0,0.35912600330006844,0.1775,0,9.4,Low,,False
+C0307,Marta Horvath,Individual,Employee,IE,Low,2880.0,NONE,,0,0.3582181035870434,0.1725,0,9.3,Low,,False
+C0298,Saoirse Doyle,Individual,Retired,IE,Low,1680.0,NONE,,0,0.3581411402879311,0.1675,0,9.2,Low,,False
+C0071,Aoife Murphy,Individual,Employee,IE,Low,1590.0,NONE,,0,0.3581977108502395,0.17,0,9.2,Low,,False
+C0220,Wei Lynch,Individual,Employee,IE,Low,3170.0,NONE,,0,0.35739358964364354,0.165,0,9.1,Low,,False
+C0276,Emma Murphy,Individual,Employee,IE,Low,3250.0,NONE,,0,0.3571224008928286,0.1625,0,9.1,Low,,False
+C0073,Elena Kelly,Individual,Retired,IE,Low,3530.0,NONE,,0,0.3567947233979021,0.16,0,9.0,Low,,False
+C0195,Chen Brennan,Individual,Employee,IE,Low,3240.0,NONE,,0,0.356688032653584,0.155,0,8.9,Low,,False
+C0242,Conor O'Brien,Individual,Employee,IE,Low,4530.0,NONE,,0,0.35675914459259395,0.1575,0,8.9,Low,,False
+C0074,Grace Brennan,Individual,Employee,IE,Low,2820.0,NONE,,0,0.3559934876810447,0.1525,0,8.8,Low,,False
+C0096,Tomas Fitzgerald,Individual,Retired,IE,Low,1980.0,NONE,,0,0.3559656952595854,0.15,0,8.8,Low,,False
+C0179,Oisin Fitzgerald,Individual,Healthcare worker,IE,Low,5340.0,NONE,,0,0.35590667369272966,0.1475,0,8.7,Low,,False
+C0002,Tomas Lynch,Individual,Retired,IE,Low,1630.0,NONE,,0,0.35544001300000705,0.1425,0,8.6,Low,,False
+C0138,Oisin Fitzgerald,Individual,Employee,IE,Low,2380.0,NONE,,0,0.35562410920729814,0.145,0,8.6,Low,,False
+C0068,Marta Daly,Individual,Employee,GB,Low,2710.0,NONE,,0,0.355257199025588,0.14,0,8.5,Low,,False
+C0312,Wei Lynch,Individual,Healthcare worker,IE,Low,2570.0,NONE,,0,0.35513412329230604,0.135,0,8.4,Low,,False
+C0107,Ivana Brennan,Individual,Healthcare worker,ES,Low,4140.0,NONE,,0,0.35524969187450345,0.1375,0,8.4,Low,,False
+C0257,Anna Kowalski,Individual,Employee,IE,Low,3150.0,NONE,,0,0.3550971031617996,0.1325,0,8.3,Low,,False
+C0207,Cian Kelly,Individual,Employee,IE,Low,3550.0,NONE,,0,0.355044350700901,0.1275,0,8.2,Low,,False
+C0197,Anna Byrne,Individual,Employee,IE,Low,4590.0,NONE,,0,0.35505687678965453,0.13,0,8.2,Low,,False
+C0235,Piotr Moran,Individual,Retired,IE,Low,2500.0,NONE,,0,0.3548928882504014,0.125,0,8.1,Low,,False
+C0243,Conor Garcia,Individual,Retired,IE,Low,3590.0,NONE,,0,0.3545104699177326,0.1225,0,8.1,Low,,False
+C0175,Mateo Petrov,Individual,Employee,IE,Low,2910.0,NONE,,0,0.3542947956634739,0.12,0,8.0,Low,,False
+C0015,Conor O'Brien,Individual,Employee,PL,Low,3790.0,NONE,,0,0.3542512557195201,0.1175,0,7.9,Low,,False
+C0262,Tomas Ryan,Individual,Employee,ES,Low,1770.0,NONE,,0,0.3533248127148755,0.11,0,7.8,Low,,False
+C0066,Ravi Novak,Individual,Employee,IE,Low,3320.0,NONE,,0,0.3532980034594403,0.1075,0,7.7,Low,,False
+C0248,Daniel Quinn,Individual,Employee,IE,Low,2790.0,NONE,,0,0.3530995179565,0.1025,0,7.6,Low,,False
+C0225,Tomas Doyle,Individual,Employee,GB,Low,2980.0,NONE,,0,0.3532904361000186,0.105,0,7.6,Low,,False
+C0221,Ola Byrne,Individual,Employee,LT,Low,1520.0,NONE,,0,0.35217437207248914,0.1,0,7.5,Low,,False
+C0287,Ravi Kelly,Individual,Employee,IE,Low,2650.0,NONE,,0,0.351728464878667,0.095,0,7.4,Low,,False
+C0168,Lukas Smith,Individual,Employee,IE,Low,2770.0,NONE,,0,0.35207458824931864,0.0975,0,7.4,Low,,False
+C0086,Wei McCarthy,Individual,Employee,IE,Low,4440.0,NONE,,0,0.3508808053694715,0.0925,0,7.3,Low,,False
+C0031,Cian Nolan,Individual,Healthcare worker,IE,Low,6000.0,NONE,,0,0.3507985943135165,0.0875,0,7.2,Low,,False
+C0005,Sofia Ryan,Individual,Retired,IE,Low,2500.0,NONE,,0,0.3508094340443283,0.09,0,7.2,Low,,False
+C0093,Saoirse Doyle,Individual,Employee,IE,Low,4780.0,NONE,,0,0.3507221592669931,0.085,0,7.1,Low,,False
+C0141,Ola Kowalski,Individual,Healthcare worker,IE,Low,4180.0,NONE,,0,0.3506072934627889,0.08,0,7.0,Low,,False
+C0034,Emma McCarthy,Individual,Employee,LT,Low,2790.0,NONE,,0,0.3505770039969618,0.0775,0,6.9,Low,,False
+C0209,Saoirse Fitzgerald,Individual,Employee,PL,Low,5030.0,NONE,,0,0.350440769918389,0.075,0,6.9,Low,,False
+C0264,Darragh Garcia,Individual,Employee,IE,Low,3680.0,NONE,,0,0.34963884284962654,0.0675,0,6.7,Low,,False
+C0263,Liam McCarthy,Individual,Healthcare worker,IE,Low,3660.0,NONE,,0,0.34923510679574293,0.0625,0,6.6,Low,,False
+C0249,Sofia Horvath,Individual,Retired,IE,Low,2490.0,NONE,,0,0.34940641407791384,0.065,0,6.6,Low,,False
+C0238,Grace Novak,Individual,Healthcare worker,IE,Low,4470.0,NONE,,0,0.34890391900954265,0.06,0,6.5,Low,,False
+C0121,Sean O'Connor,Individual,Employee,IE,Low,2320.0,NONE,,0,0.3488071513049928,0.0575,0,6.4,Low,,False
+C0122,Oisin O'Brien,Individual,Employee,IE,Low,4620.0,NONE,,0,0.34853774855944214,0.055,0,6.4,Low,,False
+C0165,Ola Horvath,Individual,Retired,PL,Low,2540.0,NONE,,0,0.3484682895996586,0.0525,0,6.3,Low,,False
+C0084,Niamh Nolan,Individual,Healthcare worker,IE,Low,3580.0,NONE,,0,0.34841285135718886,0.05,0,6.2,Low,,False
+C0199,Elena Byrne,Individual,Healthcare worker,IE,Low,3350.0,NONE,,0,0.348348815084833,0.0475,0,6.2,Low,,False
+C0283,Liam Daly,Individual,Healthcare worker,IE,Low,3670.0,NONE,,0,0.34810035467088624,0.045,0,6.1,Low,,False
+C0296,Liam Kumar,Individual,Employee,IE,Low,2400.0,NONE,,0,0.3480087062341138,0.0425,0,6.1,Low,,False
+C0157,Ana Byrne,Individual,Retired,IE,Low,2670.0,NONE,,0,0.3478720482765198,0.04,0,6.0,Low,,False
+C0081,Mateo Murphy,Individual,Employee,IE,Low,6300.0,NONE,,0,0.34766026638006253,0.0375,0,5.9,Low,,False
+C0218,Conor Moran,Individual,Employee,IE,Low,3230.0,NONE,,0,0.34691282914397437,0.0325,0,5.8,Low,,False
+C0223,Marta Quinn,Individual,Employee,IE,Low,2930.0,NONE,,0,0.34680133510905964,0.03,0,5.8,Low,,False
+C0193,Oisin Lynch,Individual,Employee,IE,Low,2910.0,NONE,,0,0.346454834008669,0.0275,0,5.7,Low,,False
+C0007,Ola Kumar,Individual,Employee,IE,Low,4020.0,NONE,,0,0.3463755964663175,0.025,0,5.6,Low,,False
+C0297,Daniel Quinn,Individual,Employee,IE,Low,4050.0,NONE,,0,0.3463069920674533,0.0225,0,5.6,Low,,False
+C0167,Daniel Walsh,Individual,Employee,IE,Low,3080.0,NONE,,0,0.34617701138665313,0.02,0,5.5,Low,,False
+C0029,Saoirse Moran,Individual,Employee,IE,Low,3030.0,NONE,,0,0.3456323877170163,0.015,0,5.4,Low,,False
+C0095,Ivana Nowak,Individual,Employee,IE,Low,4040.0,NONE,,0,0.3461665780420607,0.0175,0,5.4,Low,,False
+C0192,Anna Walsh,Individual,Employee,IE,Low,2260.0,NONE,,0,0.3442135879526207,0.01,0,5.2,Low,,False
+C0102,Joao Garcia,Individual,Employee,IE,Low,5620.0,NONE,,0,0.342290437581126,0.0075,0,5.2,Low,,False
+C0316,Aoife Kelly,Individual,Employee,IE,Low,3020.0,NONE,,0,0.3399951406782428,0.0025,0,5.1,Low,,False

@@ -1,0 +1,8 @@
+rule_id,rule,reason_code,logic,target_typology,alerts,customers_flagged,true_positive_customers,false_positive_customers,precision,typology_cases,typology_caught,recall_on_typology,false_positive_rate
+R01,Structuring: cash just under EUR 10k,RC01,"3+ cash deposits of EUR 8,000-9,999 within 30 days",STRUCTURING,16,12,7,5,0.583,12,7,0.583,0.0152
+R02,Rapid in-out (pass-through),RC02,>=80% of inflows >= EUR 10k (and >= 75% of monthly profile) moved out within 3 days,MULE,28,22,22,0,1.0,12,12,1.0,0.0
+R03,Repeated round-amount transfers,RC03,"3+ non-card transactions >= EUR 3,000 in exact thousands within 30 days",ROUND,10,10,10,0,1.0,10,10,1.0,0.0
+R04,Activity spike vs KYC profile,RC04,"monthly inflows > 3x expected turnover and >= EUR 15,000",SPIKE,74,63,57,6,0.905,10,9,0.9,0.0182
+R05,FATF high-risk jurisdiction,RC05,"any FATF black-list flow, or >= EUR 5,000 grey-list flows in 30 days",HIGH_RISK_GEO,20,10,6,4,0.6,10,6,0.6,0.0122
+R06,Dormant account reactivation,RC06,"first activity after 90+ days dormant with >= EUR 5,000 moved in 30 days",DORMANT,14,14,8,6,0.571,8,8,1.0,0.0182
+R07,Fan-in (many-to-one),RC07,inbound from 10+ distinct payers in 7 days (25+ for businesses),FAN_IN,14,13,8,5,0.615,9,8,0.889,0.0152
